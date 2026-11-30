@@ -1,0 +1,32 @@
+{
+  "type": "apk",
+  "name": "Wi-Fi ADB",
+  "summary": "Turn ADB on or off over your current Wi-Fi",
+  "description": "One button enables ADB on port 5555 for the current IPv4 Wi-Fi subnet. Requires Magisk and USB debugging. ADB computer authorization stays on.",
+  "author": "thooton",
+  "homepage": "https://github.com/thooton/wave_packages/tree/master/wifi-adb",
+  "requires": {
+    "device": [
+      "XP3800"
+    ],
+    "sdk": 27
+  },
+  "depends": [],
+  "conflicts": [],
+  "replaces": [],
+  "section": "tools",
+  "id": "com.wifiadb.xp3",
+  "version": "1.0.0",
+  "download": {
+    "url": "https://github.com/thooton/wave_packages/releases/download/wifi-adb-1.0.0/wifi-adb-1.0.0.apk",
+    "size": 18732,
+    "sha256": "382b76ad36abfa27479fbde3a62a5ca2fde65fcf32e3af45e310db8eef2faea9"
+  },
+  "changes": [
+    {
+      "version": "1.0.0",
+      "date": "2026-11-29",
+      "text": "Toggle local wireless debugging."
+    }
+  ]
+}
