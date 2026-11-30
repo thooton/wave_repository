@@ -1,8 +1,8 @@
 {
   "type": "apk",
   "name": "Wi-Fi ADB",
-  "summary": "Turn ADB on or off over your current Wi-Fi",
-  "description": "One button enables ADB on port 5555 for the current IPv4 Wi-Fi subnet. Requires Magisk and USB debugging. ADB computer authorization stays on.",
+  "summary": "Turn ADB on or off over Wi-Fi or your phone's hotspot",
+  "description": "One button enables ADB on port 5555 for the local Wi-Fi subnet, including your phone's personal hotspot. Requires Magisk and USB debugging. ADB computer authorization stays on.",
   "author": "thooton",
   "homepage": "https://github.com/thooton/wave_packages/tree/master/wifi-adb",
   "requires": {
@@ -16,13 +16,18 @@
   "replaces": [],
   "section": "tools",
   "id": "com.wifiadb.xp3",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/wifi-adb-1.0.0/wifi-adb-1.0.0.apk",
-    "size": 18732,
-    "sha256": "382b76ad36abfa27479fbde3a62a5ca2fde65fcf32e3af45e310db8eef2faea9"
+    "url": "https://github.com/thooton/wave_packages/releases/download/wifi-adb-1.0.1/wifi-adb-1.0.1.apk",
+    "size": 20544,
+    "sha256": "bbe2b79f3a86461fa3fda5724d0e6f76992fc6d38a2e244cc23bd82c715c0a41"
   },
   "changes": [
+    {
+      "version": "1.0.1",
+      "date": "2026-11-29",
+      "text": "Support the phone’s Wi-Fi hotspot."
+    },
     {
       "version": "1.0.0",
       "date": "2026-11-29",
