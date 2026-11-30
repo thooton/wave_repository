@@ -16,13 +16,18 @@
   "replaces": [],
   "section": "tools",
   "id": "com.wifiadb.xp3",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/wifi-adb-1.0.1/wifi-adb-1.0.1.apk",
-    "size": 20544,
-    "sha256": "bbe2b79f3a86461fa3fda5724d0e6f76992fc6d38a2e244cc23bd82c715c0a41"
+    "url": "https://github.com/thooton/wave_packages/releases/download/wifi-adb-1.0.2/wifi-adb-1.0.2.apk",
+    "size": 20260,
+    "sha256": "a59ed88eeb8d9e37b26f62d2aaaebed2b3502bd30e777bf37972b44acfe60d8b"
   },
   "changes": [
+    {
+      "version": "1.0.2",
+      "date": "2026-11-29",
+      "text": "Discover hotspot interfaces in the kernel."
+    },
     {
       "version": "1.0.1",
       "date": "2026-11-29",
