@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.4",
+  "version": "1.9.5",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.4/messages-improved-1.9.4.zip",
-    "size": 3724983,
-    "sha256": "ecb976eadfe771bc97156aab8e65bfba8e11be4b117c8a2880b62a7caabdf240"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.5/messages-improved-1.9.5.zip",
+    "size": 3725254,
+    "sha256": "50e0ea40fcc6b21ab22ab38493ef7c660f024b876ec67ac6a76ecbba36060081"
   },
   "changes": [
+    {
+      "version": "1.9.5",
+      "date": "2026-11-30",
+      "text": "Honor Android blocked numbers for iMessage."
+    },
     {
       "version": "1.9.4",
       "date": "2026-11-27",
@@ -39,7 +44,7 @@
       "text": "Release MMS process binding on teardown."
     },
     {
-      "version": "1.9.3",
+      "version": "1.9.5",
       "date": "2026-11-27",
       "text": "Revise catalog descriptions and retire Book Recs."
     },
@@ -72,11 +77,6 @@
       "version": "1.8.44",
       "date": "2026-11-24",
       "text": "Ship-time AOT + rcs_service_api.jar precompile, cold conversation open deferrals and warm-up."
-    },
-    {
-      "version": "1.8.43",
-      "date": "2026-11-24",
-      "text": "Batch inbox recipient prefetch, off-main E.164/ICU warm-up, deferred secondary inbox queries, rounded avatar cache, inbox row bind micro-opts."
     }
   ]
 }
