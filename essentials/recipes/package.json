@@ -16,13 +16,18 @@
   "replaces": [],
   "section": "essentials",
   "id": "com.recipes.xp3",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/recipes-1.3.1/recipes-1.3.1.apk",
-    "size": 773369,
-    "sha256": "6960aed3b6271dbb1b8c55d8c34f64c5f49d3bb3fb45664077ca87d5ff15f5a5"
+    "url": "https://github.com/thooton/wave_packages/releases/download/recipes-1.3.2/recipes-1.3.2.apk",
+    "size": 773373,
+    "sha256": "9250d9f0c97df3f3c350393bad1e3b513e06424eb80692ce3e4015627070c22e"
   },
   "changes": [
+    {
+      "version": "1.3.2",
+      "date": "2026-11-30",
+      "text": "Show collections' own covers."
+    },
     {
       "version": "1.3.1",
       "date": "2026-11-30",
@@ -44,7 +49,7 @@
       "text": "A read-only recipe finder with a pluggable source."
     },
     {
-      "version": "1.3.1",
+      "version": "1.3.2",
       "date": "2026-11-27",
       "text": "Revise catalog descriptions and retire Book Recs."
     },
