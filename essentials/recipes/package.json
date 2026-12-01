@@ -16,13 +16,18 @@
   "replaces": [],
   "section": "essentials",
   "id": "com.recipes.xp3",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/recipes-1.3.2/recipes-1.3.2.apk",
-    "size": 773373,
-    "sha256": "9250d9f0c97df3f3c350393bad1e3b513e06424eb80692ce3e4015627070c22e"
+    "url": "https://github.com/thooton/wave_packages/releases/download/recipes-1.3.3/recipes-1.3.3.apk",
+    "size": 744489,
+    "sha256": "c1031d129131e7e2a1149afaf20dc3fd78c715064dde4616a21e1247ebf792e2"
   },
   "changes": [
+    {
+      "version": "1.3.3",
+      "date": "2026-11-30",
+      "text": "Original home labels, and Back from a search goes home."
+    },
     {
       "version": "1.3.2",
       "date": "2026-11-30",
@@ -49,7 +54,7 @@
       "text": "A read-only recipe finder with a pluggable source."
     },
     {
-      "version": "1.3.2",
+      "version": "1.3.3",
       "date": "2026-11-27",
       "text": "Revise catalog descriptions and retire Book Recs."
     },
