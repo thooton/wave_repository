@@ -12,13 +12,18 @@
     "sdk": 27
   },
   "id": "com.wave.xp3",
-  "version": "0.7.46",
+  "version": "0.7.47",
   "download": {
-    "url": "https://github.com/thooton/wave/releases/download/wave-0.7.46/wave-0.7.46.apk",
-    "size": 236662,
-    "sha256": "bfef4d20c4ecacd8eb0a98b98dc48733bb473dd1827c8195314a2001421057bb"
+    "url": "https://github.com/thooton/wave/releases/download/wave-0.7.47/wave-0.7.47.apk",
+    "size": 236790,
+    "sha256": "853fd6ccedc2e70b9146aa50e990e802f5db959ca25740cf1b5cadcb87bf2480"
   },
   "changes": [
+    {
+      "version": "0.7.47",
+      "date": "2026-12-04",
+      "text": "Refresh on Installed scrolls back to the top so new updates show."
+    },
     {
       "version": "0.7.46",
       "date": "2026-12-04",
@@ -63,11 +68,6 @@
       "version": "0.7.36",
       "date": "2026-11-20",
       "text": "Rename Home sections to Device and Links; allow T9 in Search."
-    },
-    {
-      "version": "0.7.34",
-      "date": "2026-11-20",
-      "text": "Move Home root status below the welcome header."
     }
   ]
 }
