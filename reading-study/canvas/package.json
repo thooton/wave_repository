@@ -16,13 +16,28 @@
   "replaces": [],
   "section": "reading-study",
   "id": "com.todo.xp3",
-  "version": "1.8.3",
+  "version": "1.9.0",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/canvas-1.8.3/canvas-1.8.3.apk",
-    "size": 353027,
-    "sha256": "7cd3d51dc342cb37ec572f81cdaeb736d1dd6d875e6c303ab75139d3d77d3095"
+    "url": "https://github.com/thooton/wave_packages/releases/download/canvas-1.9.0/canvas-1.9.0.apk",
+    "size": 356123,
+    "sha256": "4e4e939fd4508a2716936b6b89582931d5bf0bb02867f4372d13e116a34d0a68"
   },
   "changes": [
+    {
+      "version": "1.9.0",
+      "date": "2026-12-04",
+      "text": "Save an assignment's files to the phone's Downloads."
+    },
+    {
+      "version": "1.9.0",
+      "date": "2026-11-27",
+      "text": "Revise catalog descriptions and retire Book Recs."
+    },
+    {
+      "version": "1.9.0",
+      "date": "2026-11-20",
+      "text": "Publish packages into their catalog folders."
+    },
     {
       "version": "1.8.3",
       "date": "2026-11-19",
@@ -34,7 +49,7 @@
       "text": "A command center that can't say its Canvas no longer stops the sync; nothing for a signed-out account is saved after sign-out; late results after the app starts over are dropped."
     },
     {
-      "version": "1.8.3",
+      "version": "1.9.0",
       "date": "2026-11-19",
       "text": "Common: setup files written whole from any thread, leftover setup files cleaned up, and every app on common bumped."
     },
@@ -44,12 +59,12 @@
       "text": "Set up from a setup file (an access token, a cookie service, or a command center's relay); no login built in."
     },
     {
-      "version": "1.8.3",
+      "version": "1.9.0",
       "date": "2026-11-19",
       "text": "Build and publish immutable Wave package releases alongside the legacy channel."
     },
     {
-      "version": "1.8.3",
+      "version": "1.9.0",
       "date": "2026-11-17",
       "text": "Turn Android backup on in every app, so adb backup can move their data to another phone."
     },
@@ -57,21 +72,6 @@
       "version": "1.7.0",
       "date": "2026-11-12",
       "text": "Launch waits behind a loading bar for the real state, and syncs faster."
-    },
-    {
-      "version": "1.6.0",
-      "date": "2026-11-12",
-      "text": "Read back a typed answer or link after turning it in."
-    },
-    {
-      "version": "1.5.2",
-      "date": "2026-10-29",
-      "text": "A failed turn-in no longer leaves 'Turning in…' on the page, and the other fixes."
-    },
-    {
-      "version": "1.5.1",
-      "date": "2026-10-28",
-      "text": "Shorter 12-hour reminder times so Reminders fits at Large."
     }
   ]
 }
