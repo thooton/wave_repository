@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.5",
+  "version": "1.9.6",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.5/messages-improved-1.9.5.zip",
-    "size": 3725254,
-    "sha256": "50e0ea40fcc6b21ab22ab38493ef7c660f024b876ec67ac6a76ecbba36060081"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.6/messages-improved-1.9.6.zip",
+    "size": 3728166,
+    "sha256": "679f679b5951504c963eccc2490d83c583bbcd7783a0c7465ac4d5401b6a8bd9"
   },
   "changes": [
+    {
+      "version": "1.9.6",
+      "date": "2026-12-04",
+      "text": "Show the latest love reaction in Messages inbox previews."
+    },
     {
       "version": "1.9.5",
       "date": "2026-11-30",
@@ -44,7 +49,7 @@
       "text": "Release MMS process binding on teardown."
     },
     {
-      "version": "1.9.5",
+      "version": "1.9.6",
       "date": "2026-11-27",
       "text": "Revise catalog descriptions and retire Book Recs."
     },
@@ -72,11 +77,6 @@
       "version": "1.8.45",
       "date": "2026-11-24",
       "text": "Fix RowTextView scroll crash, sent photo inline style, attachment-exit scroll position, and photo fullscreen-before-zoom."
-    },
-    {
-      "version": "1.8.44",
-      "date": "2026-11-24",
-      "text": "Ship-time AOT + rcs_service_api.jar precompile, cold conversation open deferrals and warm-up."
     }
   ]
 }
