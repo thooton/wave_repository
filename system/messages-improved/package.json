@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.10",
+  "version": "1.9.11",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.10/messages-improved-1.9.10.zip",
-    "size": 3730140,
-    "sha256": "0d7a9c4b76976f51d8945605a5021552bf79ab8870e826e30eee9903375ca71a"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.11/messages-improved-1.9.11.zip",
+    "size": 3729547,
+    "sha256": "bd75c97c709c6757c11e25c41b8081ecb4108e83f5ee19dc06707790e005c92f"
   },
   "changes": [
+    {
+      "version": "1.9.11",
+      "date": "2026-12-04",
+      "text": "Save shared attachments and templates on the SD card."
+    },
     {
       "version": "1.9.10",
       "date": "2026-12-04",
@@ -49,7 +54,7 @@
       "text": "Reactions notify as a normal text message notification."
     },
     {
-      "version": "1.9.10",
+      "version": "1.9.11",
       "date": "2026-12-04",
       "text": "Show the latest love reaction in Messages inbox previews."
     },
@@ -69,14 +74,9 @@
       "text": "Release MMS process binding on teardown."
     },
     {
-      "version": "1.9.10",
+      "version": "1.9.11",
       "date": "2026-11-27",
       "text": "Revise catalog descriptions and retire Book Recs."
-    },
-    {
-      "version": "1.9.2",
-      "date": "2026-11-25",
-      "text": "Simpler file cards."
     }
   ]
 }

@@ -16,30 +16,40 @@
   "replaces": [],
   "section": "reading-study",
   "id": "com.books.xp3",
-  "version": "1.1.7",
+  "version": "1.1.8",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/books-1.1.7/books-1.1.7.apk",
-    "size": 3395973,
-    "sha256": "85fd03c9c0b23d532d910bd10ee859adff7354f3889da85a0cbbe2f9bcd27b01"
+    "url": "https://github.com/thooton/wave_packages/releases/download/books-1.1.8/books-1.1.8.apk",
+    "size": 3396321,
+    "sha256": "47477c5254866818eca2b28be0c0323a5c387fc94cd5474a3e56850321bebae7"
   },
   "changes": [
     {
-      "version": "1.1.7",
+      "version": "1.1.8",
+      "date": "2026-12-04",
+      "text": "Export MOBI conversions to the SD card only."
+    },
+    {
+      "version": "1.1.8",
+      "date": "2026-11-20",
+      "text": "Publish packages into their catalog folders."
+    },
+    {
+      "version": "1.1.8",
       "date": "2026-11-19",
       "text": "Common: setup files written whole from any thread, leftover setup files cleaned up, and every app on common bumped."
     },
     {
-      "version": "1.1.7",
+      "version": "1.1.8",
       "date": "2026-11-19",
       "text": "Use common keypad and sizing helpers in existing UI consumers."
     },
     {
-      "version": "1.1.7",
+      "version": "1.1.8",
       "date": "2026-11-19",
       "text": "Build and publish immutable Wave package releases alongside the legacy channel."
     },
     {
-      "version": "1.1.7",
+      "version": "1.1.8",
       "date": "2026-11-17",
       "text": "Turn Android backup on in every app, so adb backup can move their data to another phone."
     },
@@ -62,16 +72,6 @@
       "version": "1.1.1",
       "date": "2026-10-22",
       "text": "Read and write SD card books through Android's grant for the card."
-    },
-    {
-      "version": "1.1.0",
-      "date": "2026-10-22",
-      "text": "Delete books, convert EPUB to MOBI."
-    },
-    {
-      "version": "1.1.7",
-      "date": "2026-10-17",
-      "text": "Strip explanatory and instructional text from every app."
     }
   ]
 }
