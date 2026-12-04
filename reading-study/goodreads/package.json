@@ -16,13 +16,18 @@
   "replaces": [],
   "section": "reading-study",
   "id": "com.goodreads.xp3",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/goodreads-1.0.0/goodreads-1.0.0.apk",
-    "size": 906713,
-    "sha256": "6d1d86f9735d665d5e2d3a88a8194cbc6568bc6a0b1e81249b402b033b03d90c"
+    "url": "https://github.com/thooton/wave_packages/releases/download/goodreads-1.0.1/goodreads-1.0.1.apk",
+    "size": 933697,
+    "sha256": "b19437779bbecffd5d85ad8e56cf66147f5cb18685fd96cce8c3266600473a64"
   },
   "changes": [
+    {
+      "version": "1.0.1",
+      "date": "2026-12-04",
+      "text": "Round launcher icon."
+    },
     {
       "version": "1.0.0",
       "date": "2026-11-27",
