@@ -16,35 +16,40 @@
   "replaces": [],
   "section": "tools",
   "id": "com.dictation.xp3",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/dictation-1.0.4/dictation-1.0.4.apk",
-    "size": 34361161,
-    "sha256": "62a9e73c2f194573384dea047e6e5937c475ba781c4d38fa9b8bb641f4ade6c5"
+    "url": "https://github.com/thooton/wave_packages/releases/download/dictation-1.0.5/dictation-1.0.5.apk",
+    "size": 34361193,
+    "sha256": "45322067990bff696afebfeb499f8436ee9b62f20904175a980440c36041b246"
   },
   "changes": [
+    {
+      "version": "1.0.5",
+      "date": "2026-12-04",
+      "text": "Keep screen on while dictating (1.0.5)."
+    },
     {
       "version": "1.0.4",
       "date": "2026-11-24",
       "text": "Raise decode thread pool priority during active sessions."
     },
     {
-      "version": "1.0.3",
+      "version": "1.0.5",
       "date": "2026-11-24",
       "text": "Keep streaming model feedback caches in the native runtime."
     },
     {
-      "version": "1.0.3",
+      "version": "1.0.5",
       "date": "2026-11-24",
       "text": "Verify VFPv4/FMA on compiled object file since LLD inherits crtbegin ARM attributes."
     },
     {
-      "version": "1.0.3",
+      "version": "1.0.5",
       "date": "2026-11-24",
       "text": "Force neon-vfpv4 compile flags on armeabi-v7a and parse llvm-readelf ARM attributes."
     },
     {
-      "version": "1.0.3",
+      "version": "1.0.5",
       "date": "2026-11-24",
       "text": "Add ExecuTorch v1.6.0 native runtime, benchmark CLI, JNI library, and CI build workflow."
     },
@@ -67,11 +72,6 @@
       "version": "1.0.1",
       "date": "2026-11-24",
       "text": "Pin armeabi-v7a libasr4all.so SHA-256, drop per-step stream cache copy, guard debug WAV background start."
-    },
-    {
-      "version": "1.0.0",
-      "date": "2026-11-24",
-      "text": "Add offline on-device dictation core and app."
     }
   ]
 }
