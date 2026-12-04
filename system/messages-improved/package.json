@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.8",
+  "version": "1.9.9",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.8/messages-improved-1.9.8.zip",
-    "size": 3729758,
-    "sha256": "e37721360923c44c9470161e37954768cfeae763c96d1a41c139ac4558f8e144"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.9/messages-improved-1.9.9.zip",
+    "size": 3729864,
+    "sha256": "e4032040a8836bfd4ae55d1285c01ff284bfad1e100eb685eafed8f654bffb0e"
   },
   "changes": [
+    {
+      "version": "1.9.9",
+      "date": "2026-12-04",
+      "text": "Inbox love previews no longer flicker when returning to the inbox."
+    },
     {
       "version": "1.9.8",
       "date": "2026-12-04",
@@ -39,7 +44,7 @@
       "text": "Reactions notify as a normal text message notification."
     },
     {
-      "version": "1.9.8",
+      "version": "1.9.9",
       "date": "2026-12-04",
       "text": "Show the latest love reaction in Messages inbox previews."
     },
@@ -59,7 +64,7 @@
       "text": "Release MMS process binding on teardown."
     },
     {
-      "version": "1.9.8",
+      "version": "1.9.9",
       "date": "2026-11-27",
       "text": "Revise catalog descriptions and retire Book Recs."
     },
@@ -72,11 +77,6 @@
       "version": "1.9.1",
       "date": "2026-11-25",
       "text": "Show iMessage files as cards (icon, name, size)."
-    },
-    {
-      "version": "1.9.0",
-      "date": "2026-11-25",
-      "text": "Download iMessage file attachments (PDFs, zips, ...) on demand."
     }
   ]
 }
