@@ -2,7 +2,7 @@
   "type": "apk",
   "name": "Flashlight",
   "summary": "Toggle the flashlight without opening a screen",
-  "description": "Launch Flashlight to turn the rear light on or off. Assign it to the Sonim XP3800's push-to-talk button to toggle the light with the phone open or closed.",
+  "description": "Launch Flashlight to turn the rear light on or off. You can assign Flashlight to the Sonim XP3800's push-to-talk button and use it with the flip open. If the outer display says “open flip”, open the phone to use the shortcut.",
   "author": "thooton",
   "homepage": "https://github.com/thooton/wave_packages/tree/master/flashlight",
   "requires": {
@@ -16,15 +16,20 @@
   "replaces": [],
   "section": "tools",
   "id": "com.flashlight.xp3",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/flashlight-1.0.0/flashlight-1.0.0.apk",
-    "size": 9336,
-    "sha256": "09a1a33a363d7d977345ae7c3b8fdc371738674df8696a2066f13c466e9cc205"
+    "url": "https://github.com/thooton/wave_packages/releases/download/flashlight-1.0.1/flashlight-1.0.1.apk",
+    "size": 9340,
+    "sha256": "57381ca5b93b005abbc4c1259ece1eaeff6929d7cfe8a4c33f4fd39dd25c0ef4"
   },
   "changes": [
     {
-      "version": "1.0.0",
+      "version": "1.0.1",
+      "date": "2026-12-04",
+      "text": "Document the stock closed-flip shortcut limitation."
+    },
+    {
+      "version": "1.0.1",
       "date": "2026-12-04",
       "text": "Add a headless Flashlight toggle for XP3800."
     }
