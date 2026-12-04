@@ -21,20 +21,25 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.7",
+  "version": "1.9.8",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.7/messages-improved-1.9.7.zip",
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.8/messages-improved-1.9.8.zip",
     "size": 3729758,
-    "sha256": "c7f52ad7ee6fcc3d57dadb9186e12689d48f3439dc22a28c4ad4403a2b3b2efa"
+    "sha256": "e37721360923c44c9470161e37954768cfeae763c96d1a41c139ac4558f8e144"
   },
   "changes": [
+    {
+      "version": "1.9.8",
+      "date": "2026-12-04",
+      "text": "IMessage connection notification uses the received-message status bar icon."
+    },
     {
       "version": "1.9.7",
       "date": "2026-12-04",
       "text": "Reactions notify as a normal text message notification."
     },
     {
-      "version": "1.9.7",
+      "version": "1.9.8",
       "date": "2026-12-04",
       "text": "Show the latest love reaction in Messages inbox previews."
     },
@@ -54,7 +59,7 @@
       "text": "Release MMS process binding on teardown."
     },
     {
-      "version": "1.9.7",
+      "version": "1.9.8",
       "date": "2026-11-27",
       "text": "Revise catalog descriptions and retire Book Recs."
     },
@@ -72,11 +77,6 @@
       "version": "1.9.0",
       "date": "2026-11-25",
       "text": "Download iMessage file attachments (PDFs, zips, ...) on demand."
-    },
-    {
-      "version": "1.8.46",
-      "date": "2026-11-24",
-      "text": "Keep video playback fullscreen without status bar on open, pause/OK, and menu."
     }
   ]
 }
