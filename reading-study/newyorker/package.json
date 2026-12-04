@@ -16,30 +16,45 @@
   "replaces": [],
   "section": "reading-study",
   "id": "com.newyorker.xp3",
-  "version": "1.2.5",
+  "version": "1.2.6",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/newyorker-1.2.5/newyorker-1.2.5.apk",
-    "size": 928296,
-    "sha256": "5d3d4c1f6298346be28218449513cc66278d848ff68754d032960139d49025fa"
+    "url": "https://github.com/thooton/wave_packages/releases/download/newyorker-1.2.6/newyorker-1.2.6.apk",
+    "size": 933800,
+    "sha256": "7617c79cd061cd5dafe40768b82695ba7cd116f510bfe4998ae85f5ad1410171"
   },
   "changes": [
     {
-      "version": "1.2.5",
+      "version": "1.2.6",
+      "date": "2026-12-04",
+      "text": "Round New Yorker launcher icon."
+    },
+    {
+      "version": "1.2.6",
+      "date": "2026-11-27",
+      "text": "Revise catalog descriptions and retire Book Recs."
+    },
+    {
+      "version": "1.2.6",
+      "date": "2026-11-20",
+      "text": "Publish packages into their catalog folders."
+    },
+    {
+      "version": "1.2.6",
       "date": "2026-11-19",
       "text": "Common: setup files written whole from any thread, leftover setup files cleaned up, and every app on common bumped."
     },
     {
-      "version": "1.2.5",
+      "version": "1.2.6",
       "date": "2026-11-19",
       "text": "Use common keypad and sizing helpers in existing UI consumers."
     },
     {
-      "version": "1.2.5",
+      "version": "1.2.6",
       "date": "2026-11-19",
       "text": "Build and publish immutable Wave package releases alongside the legacy channel."
     },
     {
-      "version": "1.2.5",
+      "version": "1.2.6",
       "date": "2026-11-17",
       "text": "Turn Android backup on in every app, so adb backup can move their data to another phone."
     },
@@ -57,21 +72,6 @@
       "version": "1.2.0",
       "date": "2026-10-20",
       "text": "The site's own typesetting."
-    },
-    {
-      "version": "1.1.3",
-      "date": "2026-10-20",
-      "text": "A spinner while an article loads, not a half-drawn page."
-    },
-    {
-      "version": "1.1.2",
-      "date": "2026-10-20",
-      "text": "Smaller scroll steps in lists and articles."
-    },
-    {
-      "version": "1.1.1",
-      "date": "2026-10-20",
-      "text": "The magazine's own launch icon."
     }
   ]
 }
