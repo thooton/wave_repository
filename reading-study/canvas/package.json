@@ -16,13 +16,18 @@
   "replaces": [],
   "section": "reading-study",
   "id": "com.todo.xp3",
-  "version": "1.9.1",
+  "version": "1.10.0",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/canvas-1.9.1/canvas-1.9.1.apk",
-    "size": 357871,
-    "sha256": "dfc92ff4578b004146eae2801659e6be60c4b993847fd60303d2599d986bb9cd"
+    "url": "https://github.com/thooton/wave_packages/releases/download/canvas-1.10.0/canvas-1.10.0.apk",
+    "size": 365263,
+    "sha256": "d1b4c39460c1e6da3e8f6bf5a884dce4bc88dc19eef4a969962088f17cf726d6"
   },
   "changes": [
+    {
+      "version": "1.10.0",
+      "date": "2026-12-04",
+      "text": "Save an assignment as an easy-to-read PDF on the SD card."
+    },
     {
       "version": "1.9.1",
       "date": "2026-12-04",
@@ -34,12 +39,12 @@
       "text": "Save an assignment's files to the phone's Downloads."
     },
     {
-      "version": "1.9.1",
+      "version": "1.10.0",
       "date": "2026-11-27",
       "text": "Revise catalog descriptions and retire Book Recs."
     },
     {
-      "version": "1.9.1",
+      "version": "1.10.0",
       "date": "2026-11-20",
       "text": "Publish packages into their catalog folders."
     },
@@ -54,7 +59,7 @@
       "text": "A command center that can't say its Canvas no longer stops the sync; nothing for a signed-out account is saved after sign-out; late results after the app starts over are dropped."
     },
     {
-      "version": "1.9.1",
+      "version": "1.10.0",
       "date": "2026-11-19",
       "text": "Common: setup files written whole from any thread, leftover setup files cleaned up, and every app on common bumped."
     },
@@ -64,14 +69,9 @@
       "text": "Set up from a setup file (an access token, a cookie service, or a command center's relay); no login built in."
     },
     {
-      "version": "1.9.1",
+      "version": "1.10.0",
       "date": "2026-11-19",
       "text": "Build and publish immutable Wave package releases alongside the legacy channel."
-    },
-    {
-      "version": "1.9.1",
-      "date": "2026-11-17",
-      "text": "Turn Android backup on in every app, so adb backup can move their data to another phone."
     }
   ]
 }
