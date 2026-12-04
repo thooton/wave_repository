@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.11",
+  "version": "1.9.12",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.11/messages-improved-1.9.11.zip",
-    "size": 3729547,
-    "sha256": "bd75c97c709c6757c11e25c41b8081ecb4108e83f5ee19dc06707790e005c92f"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.12/messages-improved-1.9.12.zip",
+    "size": 3730519,
+    "sha256": "8ee875add13b4d7e27b5257e371fcaad3617683122485885ffafaab2b6d781d0"
   },
   "changes": [
+    {
+      "version": "1.9.12",
+      "date": "2026-12-04",
+      "text": "Keep inbox reaction lookups out of chat startup."
+    },
     {
       "version": "1.9.11",
       "date": "2026-12-04",
@@ -54,7 +59,7 @@
       "text": "Reactions notify as a normal text message notification."
     },
     {
-      "version": "1.9.11",
+      "version": "1.9.12",
       "date": "2026-12-04",
       "text": "Show the latest love reaction in Messages inbox previews."
     },
@@ -72,11 +77,6 @@
       "version": "1.9.3",
       "date": "2026-11-27",
       "text": "Release MMS process binding on teardown."
-    },
-    {
-      "version": "1.9.11",
-      "date": "2026-11-27",
-      "text": "Revise catalog descriptions and retire Book Recs."
     }
   ]
 }
