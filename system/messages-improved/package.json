@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.12",
+  "version": "1.9.13",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.12/messages-improved-1.9.12.zip",
-    "size": 3730519,
-    "sha256": "8ee875add13b4d7e27b5257e371fcaad3617683122485885ffafaab2b6d781d0"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.13/messages-improved-1.9.13.zip",
+    "size": 3734282,
+    "sha256": "a49cc199e04330cafe3db9c8fb2fa5c4ec02bb09cabd012949f88804acba88c4"
   },
   "changes": [
+    {
+      "version": "1.9.13",
+      "date": "2026-12-06",
+      "text": "Send large iMessage attachments without MMS fallback."
+    },
     {
       "version": "1.9.12",
       "date": "2026-12-04",
@@ -59,7 +64,7 @@
       "text": "Reactions notify as a normal text message notification."
     },
     {
-      "version": "1.9.12",
+      "version": "1.9.13",
       "date": "2026-12-04",
       "text": "Show the latest love reaction in Messages inbox previews."
     },
@@ -72,11 +77,6 @@
       "version": "1.9.4",
       "date": "2026-11-27",
       "text": "Remove successful send toast."
-    },
-    {
-      "version": "1.9.3",
-      "date": "2026-11-27",
-      "text": "Release MMS process binding on teardown."
     }
   ]
 }
