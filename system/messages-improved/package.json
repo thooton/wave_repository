@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.14",
+  "version": "1.9.15",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.14/messages-improved-1.9.14.zip",
-    "size": 3738002,
-    "sha256": "28c95e3d2fc660a77f9b99bc670e07979118ae263999717a41ac5b5004d63be9"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.15/messages-improved-1.9.15.zip",
+    "size": 3738339,
+    "sha256": "120b6f8770f0f841ebc9f06d9ea15ad2901062bd6d5f90703acc6c704a6b6a7a"
   },
   "changes": [
+    {
+      "version": "1.9.15",
+      "date": "2026-12-07",
+      "text": "Align inline MMS replies with the bubble."
+    },
     {
       "version": "1.9.14",
       "date": "2026-12-07",
@@ -69,14 +74,9 @@
       "text": "Reactions notify as a normal text message notification."
     },
     {
-      "version": "1.9.14",
+      "version": "1.9.15",
       "date": "2026-12-04",
       "text": "Show the latest love reaction in Messages inbox previews."
-    },
-    {
-      "version": "1.9.5",
-      "date": "2026-11-30",
-      "text": "Honor Android blocked numbers for iMessage."
     }
   ]
 }
