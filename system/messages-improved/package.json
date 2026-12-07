@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.13",
+  "version": "1.9.14",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.13/messages-improved-1.9.13.zip",
-    "size": 3734282,
-    "sha256": "a49cc199e04330cafe3db9c8fb2fa5c4ec02bb09cabd012949f88804acba88c4"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.14/messages-improved-1.9.14.zip",
+    "size": 3738002,
+    "sha256": "28c95e3d2fc660a77f9b99bc670e07979118ae263999717a41ac5b5004d63be9"
   },
   "changes": [
+    {
+      "version": "1.9.14",
+      "date": "2026-12-07",
+      "text": "Show MMS group replies inline."
+    },
     {
       "version": "1.9.13",
       "date": "2026-12-06",
@@ -64,7 +69,7 @@
       "text": "Reactions notify as a normal text message notification."
     },
     {
-      "version": "1.9.13",
+      "version": "1.9.14",
       "date": "2026-12-04",
       "text": "Show the latest love reaction in Messages inbox previews."
     },
@@ -72,11 +77,6 @@
       "version": "1.9.5",
       "date": "2026-11-30",
       "text": "Honor Android blocked numbers for iMessage."
-    },
-    {
-      "version": "1.9.4",
-      "date": "2026-11-27",
-      "text": "Remove successful send toast."
     }
   ]
 }
