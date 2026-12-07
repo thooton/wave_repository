@@ -16,13 +16,18 @@
   "replaces": [],
   "section": "reading-study",
   "id": "com.todo.xp3",
-  "version": "1.10.0",
+  "version": "1.11.0",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/canvas-1.10.0/canvas-1.10.0.apk",
-    "size": 365263,
-    "sha256": "d1b4c39460c1e6da3e8f6bf5a884dce4bc88dc19eef4a969962088f17cf726d6"
+    "url": "https://github.com/thooton/wave_packages/releases/download/canvas-1.11.0/canvas-1.11.0.apk",
+    "size": 367503,
+    "sha256": "4f68cac4396465aa1910b6fabe35fcdd5cded52f5c1c0e813c97f2ea102c437b"
   },
   "changes": [
+    {
+      "version": "1.11.0",
+      "date": "2026-12-07",
+      "text": "Refresh at 5:55 PM and send a nightly assignment digest at 6 PM."
+    },
     {
       "version": "1.10.0",
       "date": "2026-12-04",
@@ -39,12 +44,12 @@
       "text": "Save an assignment's files to the phone's Downloads."
     },
     {
-      "version": "1.10.0",
+      "version": "1.11.0",
       "date": "2026-11-27",
       "text": "Revise catalog descriptions and retire Book Recs."
     },
     {
-      "version": "1.10.0",
+      "version": "1.11.0",
       "date": "2026-11-20",
       "text": "Publish packages into their catalog folders."
     },
@@ -59,7 +64,7 @@
       "text": "A command center that can't say its Canvas no longer stops the sync; nothing for a signed-out account is saved after sign-out; late results after the app starts over are dropped."
     },
     {
-      "version": "1.10.0",
+      "version": "1.11.0",
       "date": "2026-11-19",
       "text": "Common: setup files written whole from any thread, leftover setup files cleaned up, and every app on common bumped."
     },
@@ -67,11 +72,6 @@
       "version": "1.8.0",
       "date": "2026-11-19",
       "text": "Set up from a setup file (an access token, a cookie service, or a command center's relay); no login built in."
-    },
-    {
-      "version": "1.10.0",
-      "date": "2026-11-19",
-      "text": "Build and publish immutable Wave package releases alongside the legacy channel."
     }
   ]
 }
