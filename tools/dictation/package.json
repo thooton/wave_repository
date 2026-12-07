@@ -16,15 +16,20 @@
   "replaces": [],
   "section": "tools",
   "id": "com.dictation.xp3",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/dictation-1.0.5/dictation-1.0.5.apk",
+    "url": "https://github.com/thooton/wave_packages/releases/download/dictation-1.0.6/dictation-1.0.6.apk",
     "size": 34361193,
-    "sha256": "45322067990bff696afebfeb499f8436ee9b62f20904175a980440c36041b246"
+    "sha256": "34327777a582bfe18f2020b32f4f3ddccf06e06e2d5f6fbccaca5a11194fb2cf"
   },
   "changes": [
     {
-      "version": "1.0.5",
+      "version": "1.0.6",
+      "date": "2026-12-07",
+      "text": "Keep screen bright while listening."
+    },
+    {
+      "version": "1.0.6",
       "date": "2026-12-04",
       "text": "Keep screen on while dictating (1.0.5)."
     },
@@ -34,22 +39,22 @@
       "text": "Raise decode thread pool priority during active sessions."
     },
     {
-      "version": "1.0.5",
+      "version": "1.0.6",
       "date": "2026-11-24",
       "text": "Keep streaming model feedback caches in the native runtime."
     },
     {
-      "version": "1.0.5",
+      "version": "1.0.6",
       "date": "2026-11-24",
       "text": "Verify VFPv4/FMA on compiled object file since LLD inherits crtbegin ARM attributes."
     },
     {
-      "version": "1.0.5",
+      "version": "1.0.6",
       "date": "2026-11-24",
       "text": "Force neon-vfpv4 compile flags on armeabi-v7a and parse llvm-readelf ARM attributes."
     },
     {
-      "version": "1.0.5",
+      "version": "1.0.6",
       "date": "2026-11-24",
       "text": "Add ExecuTorch v1.6.0 native runtime, benchmark CLI, JNI library, and CI build workflow."
     },
@@ -67,11 +72,6 @@
       "version": "1.0.2",
       "date": "2026-11-24",
       "text": "Use native streaming feedback caches."
-    },
-    {
-      "version": "1.0.1",
-      "date": "2026-11-24",
-      "text": "Pin armeabi-v7a libasr4all.so SHA-256, drop per-step stream cache copy, guard debug WAV background start."
     }
   ]
 }
