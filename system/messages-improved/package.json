@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.16",
+  "version": "1.9.17",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.16/messages-improved-1.9.16.zip",
-    "size": 3738339,
-    "sha256": "18dd13e62ce63d5ec260622b6e54459c5f467878c9ec1ab898d5a7178e57088a"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.17/messages-improved-1.9.17.zip",
+    "size": 3738412,
+    "sha256": "ba7b4f0be8d77a30ed499212cb61b87c6379b8fefd75ee614c427c69cad9a108"
   },
   "changes": [
+    {
+      "version": "1.9.17",
+      "date": "2026-12-08",
+      "text": "Label MMS reply notifications by the reply."
+    },
     {
       "version": "1.9.16",
       "date": "2026-12-07",
@@ -72,11 +77,6 @@
       "version": "1.9.8",
       "date": "2026-12-04",
       "text": "IMessage connection notification uses the received-message status bar icon."
-    },
-    {
-      "version": "1.9.7",
-      "date": "2026-12-04",
-      "text": "Reactions notify as a normal text message notification."
     }
   ]
 }
