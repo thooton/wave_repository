@@ -16,50 +16,55 @@
   "replaces": [],
   "section": "reading-study",
   "id": "com.newyorker.xp3",
-  "version": "1.2.7",
+  "version": "1.2.8",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/newyorker-1.2.7/newyorker-1.2.7.apk",
-    "size": 934248,
-    "sha256": "0d04e1572ee4d65f254abbada23cc18ffc3b8594a0f56d9450d57498a2892898"
+    "url": "https://github.com/thooton/wave_packages/releases/download/newyorker-1.2.8/newyorker-1.2.8.apk",
+    "size": 934852,
+    "sha256": "1f0721d1f7b470cec9f49ec28da5d5bd5cff3d8c81743dc4a5bf2325597added"
   },
   "changes": [
+    {
+      "version": "1.2.8",
+      "date": "2026-12-09",
+      "text": "Restore the homepage Fiction spotlight."
+    },
     {
       "version": "1.2.7",
       "date": "2026-12-04",
       "text": "Save article PDFs to the SD card."
     },
     {
-      "version": "1.2.7",
+      "version": "1.2.8",
       "date": "2026-12-04",
       "text": "Round New Yorker launcher icon."
     },
     {
-      "version": "1.2.7",
+      "version": "1.2.8",
       "date": "2026-11-27",
       "text": "Revise catalog descriptions and retire Book Recs."
     },
     {
-      "version": "1.2.7",
+      "version": "1.2.8",
       "date": "2026-11-20",
       "text": "Publish packages into their catalog folders."
     },
     {
-      "version": "1.2.7",
+      "version": "1.2.8",
       "date": "2026-11-19",
       "text": "Common: setup files written whole from any thread, leftover setup files cleaned up, and every app on common bumped."
     },
     {
-      "version": "1.2.7",
+      "version": "1.2.8",
       "date": "2026-11-19",
       "text": "Use common keypad and sizing helpers in existing UI consumers."
     },
     {
-      "version": "1.2.7",
+      "version": "1.2.8",
       "date": "2026-11-19",
       "text": "Build and publish immutable Wave package releases alongside the legacy channel."
     },
     {
-      "version": "1.2.7",
+      "version": "1.2.8",
       "date": "2026-11-17",
       "text": "Turn Android backup on in every app, so adb backup can move their data to another phone."
     },
@@ -67,11 +72,6 @@
       "version": "1.2.2",
       "date": "2026-10-28",
       "text": "Articles end with one ink diamond, and leads without pictures, the menu and the Magazine behave."
-    },
-    {
-      "version": "1.2.1",
-      "date": "2026-10-20",
-      "text": "A larger default text size."
     }
   ]
 }
