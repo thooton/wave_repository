@@ -16,30 +16,35 @@
   "replaces": [],
   "section": "tools",
   "id": "com.print.xp3",
-  "version": "0.3.6",
+  "version": "0.3.7",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/print-0.3.6/print-0.3.6.apk",
-    "size": 3047813,
-    "sha256": "d3146c4cb3c9e6fabc1275713b858dd597f571b1a7234170bab5daf72e5d190f"
+    "url": "https://github.com/thooton/wave_packages/releases/download/print-0.3.7/print-0.3.7.apk",
+    "size": 3048637,
+    "sha256": "2b542b32e600720443accdb4bf145cb335998d4f58ca0b95d2a3f0639e3ac058"
   },
   "changes": [
+    {
+      "version": "0.3.7",
+      "date": "2026-12-09",
+      "text": "Render Preview after the page area is laid out."
+    },
     {
       "version": "0.3.6",
       "date": "2026-12-09",
       "text": "Include printable PDF form fields and annotations."
     },
     {
-      "version": "0.3.6",
+      "version": "0.3.7",
       "date": "2026-11-27",
       "text": "Revise catalog descriptions and retire Book Recs."
     },
     {
-      "version": "0.3.6",
+      "version": "0.3.7",
       "date": "2026-11-20",
       "text": "Publish packages into their catalog folders."
     },
     {
-      "version": "0.3.6",
+      "version": "0.3.7",
       "date": "2026-11-20",
       "text": "Fix the Print catalog icon and retire Musica [skip ci]."
     },
@@ -49,29 +54,24 @@
       "text": "Nothing hard-codes the installed id, so a copy under another id installs beside the original."
     },
     {
-      "version": "0.3.6",
+      "version": "0.3.7",
       "date": "2026-11-19",
       "text": "Common: setup files written whole from any thread, leftover setup files cleaned up, and every app on common bumped."
     },
     {
-      "version": "0.3.6",
+      "version": "0.3.7",
       "date": "2026-11-19",
       "text": "Use common keypad and sizing helpers in existing UI consumers."
     },
     {
-      "version": "0.3.6",
+      "version": "0.3.7",
       "date": "2026-11-19",
       "text": "Build and publish immutable Wave package releases alongside the legacy channel."
     },
     {
-      "version": "0.3.6",
+      "version": "0.3.7",
       "date": "2026-11-17",
       "text": "Turn Android backup on in every app, so adb backup can move their data to another phone."
-    },
-    {
-      "version": "0.3.1",
-      "date": "2026-10-28",
-      "text": "One bad PDF no longer spoils the rest, and a dozen screens say what they should."
     }
   ]
 }
