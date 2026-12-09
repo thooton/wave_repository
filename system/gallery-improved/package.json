@@ -2,7 +2,7 @@
   "type": "module",
   "name": "Gallery Improved",
   "summary": "Works around colored lines in Gallery and its photo picker",
-  "description": "Switches the stock Gallery to a 32-bit rendering surface to work around colored lines when opening or scrolling albums or selecting an image from another app. Photos and Gallery controls are unchanged.",
+  "description": "Switches the stock Gallery to a 32-bit rendering surface to work around colored lines when opening or scrolling albums or selecting an image from another app. Photos and Gallery controls are unchanged. Requires Android 8.1 and a matching stock Gallery APK; the installer checks it before replacing anything.",
   "author": "thooton",
   "homepage": "https://github.com/thooton/wave_packages/tree/master/mods/gallery",
   "requires": {
@@ -19,13 +19,18 @@
   "replaces": [],
   "section": "system",
   "id": "gallery_improved",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/gallery-improved-1.0.0/gallery-improved-1.0.0.zip",
-    "size": 1405551,
-    "sha256": "7d78c4e136aae738a2afacbd2dd20d72c561af08e2f606b90ff09ebda9e4b7f3"
+    "url": "https://github.com/thooton/wave_packages/releases/download/gallery-improved-1.0.1/gallery-improved-1.0.1.zip",
+    "size": 1406237,
+    "sha256": "7e388d2710761b1b9dc57a9e141fda8034ceb824856d5dee7cb47af5e748554a"
   },
   "changes": [
+    {
+      "version": "1.0.1",
+      "date": "2026-12-09",
+      "text": "Check the stock APK instead of the firmware fingerprint."
+    },
     {
       "version": "1.0.0",
       "date": "2026-12-08",
