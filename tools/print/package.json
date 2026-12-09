@@ -16,35 +16,55 @@
   "replaces": [],
   "section": "tools",
   "id": "com.print.xp3",
-  "version": "0.3.5",
+  "version": "0.3.6",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/print-0.3.5/print-0.3.5.apk",
-    "size": 796803,
-    "sha256": "cd64242f7f64e4b5d0ce12c9540b46bd0699dcb813270672f9d91617c675a0b4"
+    "url": "https://github.com/thooton/wave_packages/releases/download/print-0.3.6/print-0.3.6.apk",
+    "size": 3047813,
+    "sha256": "d3146c4cb3c9e6fabc1275713b858dd597f571b1a7234170bab5daf72e5d190f"
   },
   "changes": [
+    {
+      "version": "0.3.6",
+      "date": "2026-12-09",
+      "text": "Include printable PDF form fields and annotations."
+    },
+    {
+      "version": "0.3.6",
+      "date": "2026-11-27",
+      "text": "Revise catalog descriptions and retire Book Recs."
+    },
+    {
+      "version": "0.3.6",
+      "date": "2026-11-20",
+      "text": "Publish packages into their catalog folders."
+    },
+    {
+      "version": "0.3.6",
+      "date": "2026-11-20",
+      "text": "Fix the Print catalog icon and retire Musica [skip ci]."
+    },
     {
       "version": "0.3.5",
       "date": "2026-11-19",
       "text": "Nothing hard-codes the installed id, so a copy under another id installs beside the original."
     },
     {
-      "version": "0.3.5",
+      "version": "0.3.6",
       "date": "2026-11-19",
       "text": "Common: setup files written whole from any thread, leftover setup files cleaned up, and every app on common bumped."
     },
     {
-      "version": "0.3.5",
+      "version": "0.3.6",
       "date": "2026-11-19",
       "text": "Use common keypad and sizing helpers in existing UI consumers."
     },
     {
-      "version": "0.3.5",
+      "version": "0.3.6",
       "date": "2026-11-19",
       "text": "Build and publish immutable Wave package releases alongside the legacy channel."
     },
     {
-      "version": "0.3.5",
+      "version": "0.3.6",
       "date": "2026-11-17",
       "text": "Turn Android backup on in every app, so adb backup can move their data to another phone."
     },
@@ -52,26 +72,6 @@
       "version": "0.3.1",
       "date": "2026-10-28",
       "text": "One bad PDF no longer spoils the rest, and a dozen screens say what they should."
-    },
-    {
-      "version": "0.3.0",
-      "date": "2026-10-27",
-      "text": "Menu forgets printers, edits Recent, sorts files, acts on jobs."
-    },
-    {
-      "version": "0.2.1",
-      "date": "2026-10-27",
-      "text": "Menu does nothing, rather than repeat the screen's buttons."
-    },
-    {
-      "version": "0.2.0",
-      "date": "2026-10-26",
-      "text": "Menu opens Options, Back goes back."
-    },
-    {
-      "version": "0.1.1",
-      "date": "2026-10-26",
-      "text": "Reach printers on a Wi-Fi without internet, and find Brother printers."
     }
   ]
 }
