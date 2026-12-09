@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.17",
+  "version": "1.9.18",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.17/messages-improved-1.9.17.zip",
-    "size": 3738412,
-    "sha256": "ba7b4f0be8d77a30ed499212cb61b87c6379b8fefd75ee614c427c69cad9a108"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.18/messages-improved-1.9.18.zip",
+    "size": 3739699,
+    "sha256": "d6618a4cf65a0e6c31d8c0a02f5106861c00d4c570fa77467b3022b123e47fac"
   },
   "changes": [
+    {
+      "version": "1.9.18",
+      "date": "2026-12-09",
+      "text": "Batch receive-time list refreshes."
+    },
     {
       "version": "1.9.17",
       "date": "2026-12-08",
@@ -72,11 +77,6 @@
       "version": "1.9.9",
       "date": "2026-12-04",
       "text": "Inbox love previews no longer flicker when returning to the inbox."
-    },
-    {
-      "version": "1.9.8",
-      "date": "2026-12-04",
-      "text": "IMessage connection notification uses the received-message status bar icon."
     }
   ]
 }
