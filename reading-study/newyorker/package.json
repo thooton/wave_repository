@@ -16,13 +16,18 @@
   "replaces": [],
   "section": "reading-study",
   "id": "com.newyorker.xp3",
-  "version": "1.2.9",
+  "version": "1.2.10",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/newyorker-1.2.9/newyorker-1.2.9.apk",
-    "size": 935956,
-    "sha256": "17b76b7eaa58bea74838cc2fe582426d72ff06de13115689783e3ffd48b61361"
+    "url": "https://github.com/thooton/wave_packages/releases/download/newyorker-1.2.10/newyorker-1.2.10.apk",
+    "size": 938300,
+    "sha256": "d0c06415f41110e91532fccba8252f9df2e961a84a74e673575115c2dbdb07e3"
   },
   "changes": [
+    {
+      "version": "1.2.10",
+      "date": "2026-12-10",
+      "text": "Show illustrated panels and interactive artwork."
+    },
     {
       "version": "1.2.9",
       "date": "2026-12-10",
@@ -39,39 +44,34 @@
       "text": "Save article PDFs to the SD card."
     },
     {
-      "version": "1.2.9",
+      "version": "1.2.10",
       "date": "2026-12-04",
       "text": "Round New Yorker launcher icon."
     },
     {
-      "version": "1.2.9",
+      "version": "1.2.10",
       "date": "2026-11-27",
       "text": "Revise catalog descriptions and retire Book Recs."
     },
     {
-      "version": "1.2.9",
+      "version": "1.2.10",
       "date": "2026-11-20",
       "text": "Publish packages into their catalog folders."
     },
     {
-      "version": "1.2.9",
+      "version": "1.2.10",
       "date": "2026-11-19",
       "text": "Common: setup files written whole from any thread, leftover setup files cleaned up, and every app on common bumped."
     },
     {
-      "version": "1.2.9",
+      "version": "1.2.10",
       "date": "2026-11-19",
       "text": "Use common keypad and sizing helpers in existing UI consumers."
     },
     {
-      "version": "1.2.9",
+      "version": "1.2.10",
       "date": "2026-11-19",
       "text": "Build and publish immutable Wave package releases alongside the legacy channel."
-    },
-    {
-      "version": "1.2.9",
-      "date": "2026-11-17",
-      "text": "Turn Android backup on in every app, so adb backup can move their data to another phone."
     }
   ]
 }
