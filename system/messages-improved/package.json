@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.18",
+  "version": "1.9.19",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.18/messages-improved-1.9.18.zip",
-    "size": 3739699,
-    "sha256": "d6618a4cf65a0e6c31d8c0a02f5106861c00d4c570fa77467b3022b123e47fac"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.19/messages-improved-1.9.19.zip",
+    "size": 3744291,
+    "sha256": "e9a3379420cee20425c1b8827e9bfdc7a915db16167e30d9f599ebdc6c377872"
   },
   "changes": [
+    {
+      "version": "1.9.19",
+      "date": "2026-12-10",
+      "text": "Page exceptionally long message bodies."
+    },
     {
       "version": "1.9.18",
       "date": "2026-12-09",
@@ -72,11 +77,6 @@
       "version": "1.9.10",
       "date": "2026-12-04",
       "text": "Skip unnecessary tapback cleanup on conversation open."
-    },
-    {
-      "version": "1.9.9",
-      "date": "2026-12-04",
-      "text": "Inbox love previews no longer flicker when returning to the inbox."
     }
   ]
 }
