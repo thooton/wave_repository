@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.19",
+  "version": "1.9.20",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.19/messages-improved-1.9.19.zip",
-    "size": 3744291,
-    "sha256": "e9a3379420cee20425c1b8827e9bfdc7a915db16167e30d9f599ebdc6c377872"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.20/messages-improved-1.9.20.zip",
+    "size": 3745157,
+    "sha256": "9ea5e00a8cb47ca483fe751b7e009cc838fe2ebd0fd018923911d619edc53a9b"
   },
   "changes": [
+    {
+      "version": "1.9.20",
+      "date": "2026-12-10",
+      "text": "Keep long messages whole and inline."
+    },
     {
       "version": "1.9.19",
       "date": "2026-12-10",
@@ -72,11 +77,6 @@
       "version": "1.9.11",
       "date": "2026-12-04",
       "text": "Save shared attachments and templates on the SD card."
-    },
-    {
-      "version": "1.9.10",
-      "date": "2026-12-04",
-      "text": "Skip unnecessary tapback cleanup on conversation open."
     }
   ]
 }
