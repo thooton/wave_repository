@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.23",
+  "version": "1.9.24",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.23/messages-improved-1.9.23.zip",
-    "size": 3750586,
-    "sha256": "69b02486caaf6c7d0cee2dcede0a5c7c58ec706553654598aad4474686fe6358"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.24/messages-improved-1.9.24.zip",
+    "size": 3752112,
+    "sha256": "48ae9732e06a03c48126808f7484d6e788d061a5d67a12f106ce0d1207653d62"
   },
   "changes": [
+    {
+      "version": "1.9.24",
+      "date": "2026-12-11",
+      "text": "Open MMS photos about 0.75 s faster."
+    },
     {
       "version": "1.9.23",
       "date": "2026-12-11",
@@ -72,11 +77,6 @@
       "version": "1.9.15",
       "date": "2026-12-07",
       "text": "Align inline MMS replies with the bubble."
-    },
-    {
-      "version": "1.9.14",
-      "date": "2026-12-07",
-      "text": "Show MMS group replies inline."
     }
   ]
 }
