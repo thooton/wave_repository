@@ -1,0 +1,32 @@
+{
+  "type": "apk",
+  "name": "LocalSend",
+  "summary": "Send and receive files over Wi-Fi with the keypad",
+  "description": "The upstream LocalSend app adapted for the XP3800 keypad. Send files to LocalSend on the same network and receive to Download/LocalSend on a removable SD card. No account or internet connection is required for local transfers.",
+  "author": "LocalSend contributors; XP3800 adaptation by Wave",
+  "homepage": "https://github.com/thooton/wave_packages/tree/master/localsend",
+  "requires": {
+    "device": [
+      "XP3800"
+    ],
+    "sdk": 27
+  },
+  "depends": [],
+  "conflicts": [],
+  "replaces": [],
+  "section": "tools",
+  "id": "org.localsend.localsend_app.wave",
+  "version": "1.19.0",
+  "download": {
+    "url": "https://github.com/thooton/wave_packages/releases/download/localsend-1.19.0/localsend-1.19.0.apk",
+    "size": 111081554,
+    "sha256": "bab427f67c8b333692203963d60e945764c208a18a9259c7dace4c2f091106ee"
+  },
+  "changes": [
+    {
+      "version": "1.19.0",
+      "date": "2026-12-11",
+      "text": "Add upstream LocalSend for the XP3800 keypad."
+    }
+  ]
+}
