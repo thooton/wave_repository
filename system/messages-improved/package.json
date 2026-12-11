@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.21",
+  "version": "1.9.22",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.21/messages-improved-1.9.21.zip",
-    "size": 3746236,
-    "sha256": "3b2cd31ac14d5b96992208e5c9bd25905858e9e8d7018c8da3d18c710d3f78d4"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.22/messages-improved-1.9.22.zip",
+    "size": 3746273,
+    "sha256": "990f545a2e8f424c19e711c13139fd9c64dedfe3c0bc2a5b4c2ae6b57031c94e"
   },
   "changes": [
+    {
+      "version": "1.9.22",
+      "date": "2026-12-11",
+      "text": "Keep picked photos on iMessage."
+    },
     {
       "version": "1.9.21",
       "date": "2026-12-11",
@@ -72,11 +77,6 @@
       "version": "1.9.13",
       "date": "2026-12-06",
       "text": "Send large iMessage attachments without MMS fallback."
-    },
-    {
-      "version": "1.9.12",
-      "date": "2026-12-04",
-      "text": "Keep inbox reaction lookups out of chat startup."
     }
   ]
 }
