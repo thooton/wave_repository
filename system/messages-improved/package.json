@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.24",
+  "version": "1.9.25",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.24/messages-improved-1.9.24.zip",
-    "size": 3752112,
-    "sha256": "48ae9732e06a03c48126808f7484d6e788d061a5d67a12f106ce0d1207653d62"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.25/messages-improved-1.9.25.zip",
+    "size": 3752111,
+    "sha256": "7c28f50b34b204a540358aa8312330abb30fcb7b151a641348053793c65a1ea7"
   },
   "changes": [
+    {
+      "version": "1.9.25",
+      "date": "2026-12-11",
+      "text": "Benchmark conversation opens."
+    },
     {
       "version": "1.9.24",
       "date": "2026-12-11",
@@ -72,11 +77,6 @@
       "version": "1.9.16",
       "date": "2026-12-07",
       "text": "Test multi-slide MMS replies without adb reverse."
-    },
-    {
-      "version": "1.9.15",
-      "date": "2026-12-07",
-      "text": "Align inline MMS replies with the bubble."
     }
   ]
 }
