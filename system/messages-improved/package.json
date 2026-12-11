@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.25",
+  "version": "1.9.26",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.25/messages-improved-1.9.25.zip",
-    "size": 3752111,
-    "sha256": "7c28f50b34b204a540358aa8312330abb30fcb7b151a641348053793c65a1ea7"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.26/messages-improved-1.9.26.zip",
+    "size": 3753384,
+    "sha256": "65daa4fcf4f11bd8cb656de314e183bda4932587bb4ac61dd690eaa808abea74"
   },
   "changes": [
+    {
+      "version": "1.9.26",
+      "date": "2026-12-11",
+      "text": "Typing in the message box responds faster."
+    },
     {
       "version": "1.9.25",
       "date": "2026-12-11",
@@ -72,11 +77,6 @@
       "version": "1.9.17",
       "date": "2026-12-08",
       "text": "Label MMS reply notifications by the reply."
-    },
-    {
-      "version": "1.9.16",
-      "date": "2026-12-07",
-      "text": "Test multi-slide MMS replies without adb reverse."
     }
   ]
 }
