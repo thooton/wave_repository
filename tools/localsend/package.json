@@ -16,20 +16,25 @@
   "replaces": [],
   "section": "tools",
   "id": "org.localsend.localsend_app.wave",
-  "version": "1.19.1",
+  "version": "1.19.2",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/localsend-1.19.1/localsend-1.19.1.apk",
-    "size": 111081550,
-    "sha256": "8091f3d5611fa71cc1e6ec985279f039c328ef68ab3e9f3f21682721be64b97a"
+    "url": "https://github.com/thooton/wave_packages/releases/download/localsend-1.19.2/localsend-1.19.2.apk",
+    "size": 111081554,
+    "sha256": "0bc5092732881dcfa85890084ce32369fdb397522fdf5f1a0fa99483b0e5eee3"
   },
   "changes": [
     {
-      "version": "1.19.1",
+      "version": "1.19.2",
+      "date": "2026-12-11",
+      "text": "Open the picker on the SD card and recheck the card for each offer."
+    },
+    {
+      "version": "1.19.2",
       "date": "2026-12-11",
       "text": "Fix LocalSend card setup and manual IP entry on Oreo."
     },
     {
-      "version": "1.19.1",
+      "version": "1.19.2",
       "date": "2026-12-11",
       "text": "Add upstream LocalSend for the XP3800 keypad."
     }
