@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.20",
+  "version": "1.9.21",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.20/messages-improved-1.9.20.zip",
-    "size": 3745157,
-    "sha256": "9ea5e00a8cb47ca483fe751b7e009cc838fe2ebd0fd018923911d619edc53a9b"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.21/messages-improved-1.9.21.zip",
+    "size": 3746236,
+    "sha256": "3b2cd31ac14d5b96992208e5c9bd25905858e9e8d7018c8da3d18c710d3f78d4"
   },
   "changes": [
+    {
+      "version": "1.9.21",
+      "date": "2026-12-11",
+      "text": "Open the inbox faster from a cold start."
+    },
     {
       "version": "1.9.20",
       "date": "2026-12-10",
@@ -72,11 +77,6 @@
       "version": "1.9.12",
       "date": "2026-12-04",
       "text": "Keep inbox reaction lookups out of chat startup."
-    },
-    {
-      "version": "1.9.11",
-      "date": "2026-12-04",
-      "text": "Save shared attachments and templates on the SD card."
     }
   ]
 }
