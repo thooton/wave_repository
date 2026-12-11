@@ -21,20 +21,25 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.27",
+  "version": "1.9.28",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.27/messages-improved-1.9.27.zip",
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.28/messages-improved-1.9.28.zip",
     "size": 3753384,
-    "sha256": "220b392207e6ab9493f8d1ba6b504e922e3522c040f67a966d5e7cac3a81b0e0"
+    "sha256": "d32a4dcfa136f5f7e8664dd1c959e92fa58c62fa9555da735175e54a070024de"
   },
   "changes": [
+    {
+      "version": "1.9.28",
+      "date": "2026-12-11",
+      "text": "Measure incoming SMS latency."
+    },
     {
       "version": "1.9.27",
       "date": "2026-12-11",
       "text": "Release the inbox warm-up test fix."
     },
     {
-      "version": "1.9.27",
+      "version": "1.9.28",
       "date": "2026-12-11",
       "text": "Inbox_warm_test waits for the warm-up workers, not by reading WaveMmsReplyText."
     },
@@ -72,11 +77,6 @@
       "version": "1.9.20",
       "date": "2026-12-10",
       "text": "Keep long messages whole and inline."
-    },
-    {
-      "version": "1.9.19",
-      "date": "2026-12-10",
-      "text": "Page exceptionally long message bodies."
     }
   ]
 }
