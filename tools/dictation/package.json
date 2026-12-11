@@ -16,20 +16,25 @@
   "replaces": [],
   "section": "tools",
   "id": "com.dictation.xp3",
-  "version": "1.0.6",
+  "version": "1.1.0",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/dictation-1.0.6/dictation-1.0.6.apk",
+    "url": "https://github.com/thooton/wave_packages/releases/download/dictation-1.1.0/dictation-1.1.0.apk",
     "size": 34361193,
-    "sha256": "34327777a582bfe18f2020b32f4f3ddccf06e06e2d5f6fbccaca5a11194fb2cf"
+    "sha256": "fad091d502fe409bbb85dd143356d7b45a3429d21f85d5b31d01dffd6df8f0db"
   },
   "changes": [
+    {
+      "version": "1.1.0",
+      "date": "2026-12-11",
+      "text": "Remove filler words by default."
+    },
     {
       "version": "1.0.6",
       "date": "2026-12-07",
       "text": "Keep screen bright while listening."
     },
     {
-      "version": "1.0.6",
+      "version": "1.1.0",
       "date": "2026-12-04",
       "text": "Keep screen on while dictating (1.0.5)."
     },
@@ -39,22 +44,22 @@
       "text": "Raise decode thread pool priority during active sessions."
     },
     {
-      "version": "1.0.6",
+      "version": "1.1.0",
       "date": "2026-11-24",
       "text": "Keep streaming model feedback caches in the native runtime."
     },
     {
-      "version": "1.0.6",
+      "version": "1.1.0",
       "date": "2026-11-24",
       "text": "Verify VFPv4/FMA on compiled object file since LLD inherits crtbegin ARM attributes."
     },
     {
-      "version": "1.0.6",
+      "version": "1.1.0",
       "date": "2026-11-24",
       "text": "Force neon-vfpv4 compile flags on armeabi-v7a and parse llvm-readelf ARM attributes."
     },
     {
-      "version": "1.0.6",
+      "version": "1.1.0",
       "date": "2026-11-24",
       "text": "Add ExecuTorch v1.6.0 native runtime, benchmark CLI, JNI library, and CI build workflow."
     },
@@ -67,11 +72,6 @@
       "version": "1.0.3",
       "date": "2026-11-24",
       "text": "Plain blue microphone badge beside the dictation caret."
-    },
-    {
-      "version": "1.0.2",
-      "date": "2026-11-24",
-      "text": "Use native streaming feedback caches."
     }
   ]
 }
