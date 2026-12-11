@@ -21,13 +21,23 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.31",
+  "version": "1.9.32",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.31/messages-improved-1.9.31.zip",
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.32/messages-improved-1.9.32.zip",
     "size": 3756293,
-    "sha256": "8c02b6b63dd67b749d281fec5b6dc82779d91de2b399c57382b1edb9fa90552c"
+    "sha256": "925e913775c93e703845f978a168d0373fc107d8629a71d6895e917617020226"
   },
   "changes": [
+    {
+      "version": "1.9.32",
+      "date": "2026-12-11",
+      "text": "SMS receive priority tools; the change itself is not shipped."
+    },
+    {
+      "version": "1.9.32",
+      "date": "2026-12-11",
+      "text": "SMS receive priority study (incomplete, not shipped) and its tools."
+    },
     {
       "version": "1.9.31",
       "date": "2026-12-11",
@@ -54,7 +64,7 @@
       "text": "Release the inbox warm-up test fix."
     },
     {
-      "version": "1.9.31",
+      "version": "1.9.32",
       "date": "2026-12-11",
       "text": "Inbox_warm_test waits for the warm-up workers, not by reading WaveMmsReplyText."
     },
@@ -67,16 +77,6 @@
       "version": "1.9.25",
       "date": "2026-12-11",
       "text": "Benchmark conversation opens."
-    },
-    {
-      "version": "1.9.24",
-      "date": "2026-12-11",
-      "text": "Open MMS photos about 0.75 s faster."
-    },
-    {
-      "version": "1.9.23",
-      "date": "2026-12-11",
-      "text": "Inbox search results in about a second per letter."
     }
   ]
 }
