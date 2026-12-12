@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.9.33",
+  "version": "1.9.34",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.33/messages-improved-1.9.33.zip",
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.9.34/messages-improved-1.9.34.zip",
     "size": 3756293,
-    "sha256": "deaaafa54a291d63462a2a67dea613baf05757ab947f4df624f704272c71541e"
+    "sha256": "4bce38a6c850e50887a2c818e34ad315cfb958f07061bac86ec041037f0d1a45"
   },
   "changes": [
+    {
+      "version": "1.9.34",
+      "date": "2026-12-12",
+      "text": "Idle wakeup sampling tools and finding (not shipped)."
+    },
     {
       "version": "1.9.33",
       "date": "2026-12-11",
@@ -39,7 +44,7 @@
       "text": "SMS receive priority tools; the change itself is not shipped."
     },
     {
-      "version": "1.9.33",
+      "version": "1.9.34",
       "date": "2026-12-11",
       "text": "SMS receive priority study (incomplete, not shipped) and its tools."
     },
@@ -69,14 +74,9 @@
       "text": "Release the inbox warm-up test fix."
     },
     {
-      "version": "1.9.33",
+      "version": "1.9.34",
       "date": "2026-12-11",
       "text": "Inbox_warm_test waits for the warm-up workers, not by reading WaveMmsReplyText."
-    },
-    {
-      "version": "1.9.26",
-      "date": "2026-12-11",
-      "text": "Typing in the message box responds faster."
     }
   ]
 }
