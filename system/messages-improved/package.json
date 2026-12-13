@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.10.0",
+  "version": "1.10.1",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.10.0/messages-improved-1.10.0.zip",
-    "size": 3763258,
-    "sha256": "4f3b50329b43c54dff49cfb79be20445cb03df0ca905252695d2488f7373b3fe"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.10.1/messages-improved-1.10.1.zip",
+    "size": 3764161,
+    "sha256": "f9a7bb4e3403b2b3d7ff9aa6f1c416fd53e7767486d140a622adebe4b1dbe349"
   },
   "changes": [
+    {
+      "version": "1.10.1",
+      "date": "2026-12-13",
+      "text": "Minimize Apple IDS lookups and avoid passive queries."
+    },
     {
       "version": "1.10.0",
       "date": "2026-12-12",
@@ -49,7 +54,7 @@
       "text": "SMS receive priority tools; the change itself is not shipped."
     },
     {
-      "version": "1.10.0",
+      "version": "1.10.1",
       "date": "2026-12-11",
       "text": "SMS receive priority study (incomplete, not shipped) and its tools."
     },
@@ -72,11 +77,6 @@
       "version": "1.9.28",
       "date": "2026-12-11",
       "text": "Measure incoming SMS latency."
-    },
-    {
-      "version": "1.9.27",
-      "date": "2026-12-11",
-      "text": "Release the inbox warm-up test fix."
     }
   ]
 }
