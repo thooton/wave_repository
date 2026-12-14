@@ -8,6 +8,14 @@ the CI publish action). Commit as thooton, with no AI attribution. *Lint
 source* checks every push. *Catalog freshness* runs `tools/ship/ship audit`
 to flag public versions that were released but are not listed here.
 
+## Human-written descriptions only
+
+All app and system mod descriptions must be written and edited by humans only.
+Agents must never write, rewrite, edit, translate, or otherwise change a
+package's `description` for any reason, including during publishing. Preserve
+existing descriptions verbatim. For a new package or a requested description
+change, leave the description work to the human maintainer.
+
 ## Finish every task: commit, push, CI, publish
 
 Every Wave worker finishes completed work the same way, in every Wave
