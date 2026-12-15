@@ -21,13 +21,23 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.11.5",
+  "version": "1.11.7",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.5/messages-improved-1.11.5.zip",
-    "size": 7280309,
-    "sha256": "dd659b96b14996634904751e09eb293e82ce71e1fb8c9576a2b66e28f4a22039"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.7/messages-improved-1.11.7.zip",
+    "size": 8567237,
+    "sha256": "accf673137e9d1a45f68fca56ad469d83cadaed773b44c4a0a6f4be6221394a0"
   },
   "changes": [
+    {
+      "version": "1.11.7",
+      "date": "2026-12-15",
+      "text": "Fix sandboxed RCS setup and carrier provisioning."
+    },
+    {
+      "version": "1.11.6",
+      "date": "2026-12-15",
+      "text": "Add full setup logs and clearer failure screens."
+    },
     {
       "version": "1.11.5",
       "date": "2026-12-15",
@@ -67,16 +77,6 @@
       "version": "1.10.1",
       "date": "2026-12-13",
       "text": "Minimize Apple IDS lookups and avoid passive queries."
-    },
-    {
-      "version": "1.10.0",
-      "date": "2026-12-12",
-      "text": "Quarantine SMS from user-listed numbers."
-    },
-    {
-      "version": "1.9.34",
-      "date": "2026-12-12",
-      "text": "Idle wakeup sampling tools and finding (not shipped)."
     }
   ]
 }
