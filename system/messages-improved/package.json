@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.11.3",
+  "version": "1.11.4",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.3/messages-improved-1.11.3.zip",
-    "size": 7280334,
-    "sha256": "f99fcdf15473f77bfb2c63563a3b01249d9512d8536bbd9b0bc3ed7071ea5d37"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.4/messages-improved-1.11.4.zip",
+    "size": 7280423,
+    "sha256": "97554fbd9879e09731058206983f1fa42f1ea05c94656928a2b5c0f836e7c9ec"
   },
   "changes": [
+    {
+      "version": "1.11.4",
+      "date": "2026-12-15",
+      "text": "Split release lanes and hide completed iMessage setup."
+    },
     {
       "version": "1.11.3",
       "date": "2026-12-15",
@@ -72,11 +77,6 @@
       "version": "1.9.33",
       "date": "2026-12-11",
       "text": "Startup thread priority finding confirmed (not shipped)."
-    },
-    {
-      "version": "1.9.32",
-      "date": "2026-12-11",
-      "text": "SMS receive priority tools; the change itself is not shipped."
     }
   ]
 }
