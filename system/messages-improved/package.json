@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.11.0",
+  "version": "1.11.1",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.0/messages-improved-1.11.0.zip",
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.1/messages-improved-1.11.1.zip",
     "size": 7279039,
-    "sha256": "b22a8f1f5d084d7531a606edceed97ff4ba30494c0d1720bff91e04b799f69e9"
+    "sha256": "38e884233b98557728ea093d1fcab59fb3926d365787066a937b5c13ef152138"
   },
   "changes": [
+    {
+      "version": "1.11.1",
+      "date": "2026-12-14",
+      "text": "Keep RCS packaging inputs out of the other mods."
+    },
     {
       "version": "1.11.0",
       "date": "2026-12-14",
@@ -64,7 +69,7 @@
       "text": "SMS receive priority tools; the change itself is not shipped."
     },
     {
-      "version": "1.11.0",
+      "version": "1.11.1",
       "date": "2026-12-11",
       "text": "SMS receive priority study (incomplete, not shipped) and its tools."
     },
@@ -72,11 +77,6 @@
       "version": "1.9.31",
       "date": "2026-12-11",
       "text": "Safer APK swaps for A/B tests, startup priority finding."
-    },
-    {
-      "version": "1.9.30",
-      "date": "2026-12-11",
-      "text": "Free closed conversations once the inbox is idle."
     }
   ]
 }
