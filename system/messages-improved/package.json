@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.11.2",
+  "version": "1.11.3",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.2/messages-improved-1.11.2.zip",
-    "size": 7279440,
-    "sha256": "a7ee7f0763579f4826409b43d382e972863aa2c1e347de02016ad508363afb5f"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.3/messages-improved-1.11.3.zip",
+    "size": 7280334,
+    "sha256": "f99fcdf15473f77bfb2c63563a3b01249d9512d8536bbd9b0bc3ed7071ea5d37"
   },
   "changes": [
+    {
+      "version": "1.11.3",
+      "date": "2026-12-15",
+      "text": "Separate Modern messaging setup flows."
+    },
     {
       "version": "1.11.2",
       "date": "2026-12-14",
@@ -72,11 +77,6 @@
       "version": "1.9.32",
       "date": "2026-12-11",
       "text": "SMS receive priority tools; the change itself is not shipped."
-    },
-    {
-      "version": "1.11.2",
-      "date": "2026-12-11",
-      "text": "SMS receive priority study (incomplete, not shipped) and its tools."
     }
   ]
 }
