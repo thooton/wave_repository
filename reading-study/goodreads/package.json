@@ -2,7 +2,7 @@
   "type": "apk",
   "name": "Goodreads",
   "summary": "Discover books on Goodreads from the flip phone",
-  "description": "Browse Goodreads' popular and new books, genres and top lists, search for a book, read its description and community reviews, and keep a Want to Read list on the phone. No account needed.",
+  "description": "This replicates the Goodreads interface. You can browse popular or new books, search for books, and read descriptions\nor reviews.",
   "author": "thooton",
   "homepage": "https://github.com/thooton/wave_packages/tree/master/goodreads",
   "requires": {

@@ -2,7 +2,7 @@
   "type": "apk",
   "name": "Wave",
   "summary": "Browse, install and update XP3800 apps and system mods",
-  "description": "Wave brings apps and system mods from Git sources to your Sonim XP3800. Browse packages, check what is installed, and review changes before updating.",
+  "description": "Wave allows you to install tweaks to customize your Sonim XP3800 device.",
   "author": "thooton",
   "homepage": "https://github.com/thooton/wave",
   "requires": {

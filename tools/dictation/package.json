@@ -2,7 +2,7 @@
   "type": "apk",
   "name": "Dictation",
   "summary": "Offline voice dictation into text fields",
-  "description": "On-device English voice dictation with live streaming and automatic punctuation, integrated with Keyboard Improved. Runs completely offline using bundled Asr4All speech weights.",
+  "description": "This app provides on-device English voice dictation with automatic punctuation. It uses the asr4all-s model (28.2M parameters), which is bundled with the application.",
   "author": "thooton",
   "homepage": "https://github.com/thooton/wave_packages/tree/master/dictation",
   "requires": {

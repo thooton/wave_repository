@@ -2,7 +2,7 @@
   "type": "apk",
   "name": "Wi-Fi ADB",
   "summary": "Turn ADB on or off over Wi-Fi or your phone's hotspot",
-  "description": "One button enables ADB on port 5555 for the local Wi-Fi subnet, including your phone's personal hotspot. Requires Magisk and USB debugging. ADB computer authorization stays on.",
+  "description": "This app enables ADB debugging on port 5555 over the local Wi-Fi network. It requires root access.",
   "author": "thooton",
   "homepage": "https://github.com/thooton/wave_packages/tree/master/wifi-adb",
   "requires": {

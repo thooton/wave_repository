@@ -2,7 +2,7 @@
   "type": "module",
   "name": "Music Improved",
   "summary": "An improved Music app",
-  "description": "This tweak adds folder whitelisting to Music so that it doesn't scrounge up literally every single audio file across your entire phone and SD card, you can choose what it looks for.",
+  "description": "This tweak adds folder whitelisting to Music so that you can restrict the media search to only a few folders.",
   "author": "thooton",
   "homepage": "https://github.com/thooton/wave_packages/tree/master/mods/music",
   "requires": {

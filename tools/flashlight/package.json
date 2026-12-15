@@ -2,7 +2,7 @@
   "type": "apk",
   "name": "Flashlight",
   "summary": "Toggle the flashlight without opening a screen",
-  "description": "Launch Flashlight to turn the rear light on or off. You can assign Flashlight to the Sonim XP3800's push-to-talk button and use it with the flip open. If the outer display says “open flip”, open the phone to use the shortcut.",
+  "description": "This app turns the Sonim XP3800 flashlight on or off. Further work is required in order to make it work with the\nphone closed.",
   "author": "thooton",
   "homepage": "https://github.com/thooton/wave_packages/tree/master/flashlight",
   "requires": {

@@ -2,7 +2,7 @@
   "type": "apk",
   "name": "Books",
   "summary": "Read ebooks on your phone without a connection",
-  "description": "Browse your stored books and open them where you left off. Works offline with the keypad and supports books on the removable card.",
+  "description": "Read books loaded from the SD card in a simple and intuitive interface.",
   "author": "thooton",
   "homepage": "https://github.com/thooton/wave_packages/tree/master/books",
   "requires": {

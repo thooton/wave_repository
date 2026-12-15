@@ -2,7 +2,7 @@
   "type": "apk",
   "name": "Charge",
   "summary": "Find EV chargers near you",
-  "description": "This app allows you to find EV chargers near you and use them! Currently, only Tesla Superchargers are supported.",
+  "description": "This app allows you to find EV chargers near you and use them. Currently, only Tesla Superchargers are supported.",
   "author": "thooton",
   "homepage": "https://github.com/thooton/wave_packages/tree/master/charge",
   "requires": {

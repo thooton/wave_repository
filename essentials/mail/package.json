@@ -2,7 +2,7 @@
   "type": "apk",
   "name": "Mail",
   "summary": "An easy-to-use Gmail app",
-  "description": "Access your Gmail inbox on your Sonim XP3800! You can read threads, scroll through your inbox, and send replies and new emails.",
+  "description": "Access your Gmail inbox on your Sonim XP3800. You can read threads, scroll through your inbox, and send replies and new emails.",
   "author": "thooton",
   "homepage": "https://github.com/thooton/wave_packages/tree/master/mail",
   "requires": {
