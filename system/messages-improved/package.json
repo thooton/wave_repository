@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.11.4",
+  "version": "1.11.5",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.4/messages-improved-1.11.4.zip",
-    "size": 7280423,
-    "sha256": "97554fbd9879e09731058206983f1fa42f1ea05c94656928a2b5c0f836e7c9ec"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.5/messages-improved-1.11.5.zip",
+    "size": 7280309,
+    "sha256": "dd659b96b14996634904751e09eb293e82ce71e1fb8c9576a2b66e28f4a22039"
   },
   "changes": [
+    {
+      "version": "1.11.5",
+      "date": "2026-12-15",
+      "text": "Keep Modern messaging setup screens awake."
+    },
     {
       "version": "1.11.4",
       "date": "2026-12-15",
@@ -72,11 +77,6 @@
       "version": "1.9.34",
       "date": "2026-12-12",
       "text": "Idle wakeup sampling tools and finding (not shipped)."
-    },
-    {
-      "version": "1.9.33",
-      "date": "2026-12-11",
-      "text": "Startup thread priority finding confirmed (not shipped)."
     }
   ]
 }
