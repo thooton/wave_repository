@@ -21,62 +21,62 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.11.8",
+  "version": "1.11.9",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.8/messages-improved-1.11.8.zip",
-    "size": 8567236,
-    "sha256": "3094dcb9271697203ae7b5c1f9c5da451ecd8c205c336548dc84dc9b44e36e97"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.9/messages-improved-1.11.9.zip",
+    "size": 8591271,
+    "sha256": "e88f816fe470db16bc66886bc422f960be6c933becbb8a46ea2d9c523afcc45e"
   },
   "changes": [
     {
-      "version": "1.11.8",
+      "version": "1.11.9",
       "date": "2026-12-15",
-      "text": "Keep overlay APKs in mod-specific firmware tree."
+      "text": "Update phone registration reader documentation."
     },
     {
-      "version": "1.11.7",
+      "version": "1.11.9",
       "date": "2026-12-15",
-      "text": "Fix sandboxed RCS setup and carrier provisioning."
+      "text": "Show all launch benchmark summaries in A/B output."
     },
     {
-      "version": "1.11.6",
+      "version": "1.11.9",
       "date": "2026-12-15",
-      "text": "Add full setup logs and clearer failure screens."
+      "text": "Factor seed prefs XML builder and test it."
     },
     {
-      "version": "1.11.5",
+      "version": "1.11.9",
       "date": "2026-12-15",
-      "text": "Keep Modern messaging setup screens awake."
+      "text": "Export Tachyon phone registration and seed carrier-OTP helper configs."
     },
     {
-      "version": "1.11.4",
+      "version": "1.11.9",
       "date": "2026-12-15",
-      "text": "Split release lanes and hide completed iMessage setup."
+      "text": "Throttle legacy RCS recovery and avoid duplicate automatic renewal."
     },
     {
-      "version": "1.11.3",
+      "version": "1.11.9",
       "date": "2026-12-15",
-      "text": "Separate Modern messaging setup flows."
+      "text": "Recover RCS when the active core rejects a seemingly fresh token."
     },
     {
-      "version": "1.11.2",
-      "date": "2026-12-14",
-      "text": "Speed-compile the RCS system server overlay."
+      "version": "1.11.9",
+      "date": "2026-12-15",
+      "text": "Discard superseded inbox queries and recover from early query failure."
     },
     {
-      "version": "1.11.1",
-      "date": "2026-12-14",
-      "text": "Keep RCS packaging inputs out of the other mods."
+      "version": "1.11.9",
+      "date": "2026-12-15",
+      "text": "Stop RCS setup promptly when the carrier throttles requests."
     },
     {
-      "version": "1.11.0",
-      "date": "2026-12-14",
-      "text": "RCS through Modern Messages."
+      "version": "1.11.9",
+      "date": "2026-12-15",
+      "text": "Keep RCS setup cleanup scoped to its own installs."
     },
     {
-      "version": "1.10.2",
-      "date": "2026-12-14",
-      "text": "Reduce composer typing work."
+      "version": "1.11.9",
+      "date": "2026-12-15",
+      "text": "Preserve device logs during inbox A/B tests."
     }
   ]
 }
