@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.11.11",
+  "version": "1.11.12",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.11/messages-improved-1.11.11.zip",
-    "size": 8591801,
-    "sha256": "55ae764d6f5b44eb10167fab2be8bd8de90ba51e2f3871e2d89e1135d2a1c873"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.12/messages-improved-1.11.12.zip",
+    "size": 8594207,
+    "sha256": "bfff1c725eaa907d26a98ebe8c3750dde9fa2a7b73dddb8ec5ef613843ab2809"
   },
   "changes": [
+    {
+      "version": "1.11.12",
+      "date": "2026-12-15",
+      "text": "Fix phone registration seeding and reuse existing RCS config."
+    },
     {
       "version": "1.11.11",
       "date": "2026-12-15",
@@ -39,44 +44,39 @@
       "text": "Replenish inbox pools after first frame."
     },
     {
-      "version": "1.11.11",
+      "version": "1.11.12",
       "date": "2026-12-15",
       "text": "Update phone registration reader documentation."
     },
     {
-      "version": "1.11.11",
+      "version": "1.11.12",
       "date": "2026-12-15",
       "text": "Show all launch benchmark summaries in A/B output."
     },
     {
-      "version": "1.11.11",
+      "version": "1.11.12",
       "date": "2026-12-15",
       "text": "Factor seed prefs XML builder and test it."
     },
     {
-      "version": "1.11.11",
+      "version": "1.11.12",
       "date": "2026-12-15",
       "text": "Export Tachyon phone registration and seed carrier-OTP helper configs."
     },
     {
-      "version": "1.11.11",
+      "version": "1.11.12",
       "date": "2026-12-15",
       "text": "Throttle legacy RCS recovery and avoid duplicate automatic renewal."
     },
     {
-      "version": "1.11.11",
+      "version": "1.11.12",
       "date": "2026-12-15",
       "text": "Recover RCS when the active core rejects a seemingly fresh token."
     },
     {
-      "version": "1.11.11",
+      "version": "1.11.12",
       "date": "2026-12-15",
       "text": "Discard superseded inbox queries and recover from early query failure."
-    },
-    {
-      "version": "1.11.11",
-      "date": "2026-12-15",
-      "text": "Stop RCS setup promptly when the carrier throttles requests."
     }
   ]
 }
