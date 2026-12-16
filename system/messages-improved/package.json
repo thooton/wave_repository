@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.11.17",
+  "version": "1.11.20",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.17/messages-improved-1.11.17.zip",
-    "size": 8593951,
-    "sha256": "988480d6401c4674c234b6da44de00a8a3d3537fb309f54b59b5030517fedef4"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.20/messages-improved-1.11.20.zip",
+    "size": 8593949,
+    "sha256": "e105f4de81dec38ed279823a7ba9b76869e095e5cff875bbe2541c4d9e843644"
   },
   "changes": [
+    {
+      "version": "1.11.20",
+      "date": "2026-12-16",
+      "text": "Use carrier verification when phone RCS registration is missing."
+    },
     {
       "version": "1.11.17",
       "date": "2026-12-16",
@@ -69,14 +74,9 @@
       "text": "Replenish inbox pools after first frame."
     },
     {
-      "version": "1.11.17",
+      "version": "1.11.20",
       "date": "2026-12-15",
       "text": "Update phone registration reader documentation."
-    },
-    {
-      "version": "1.11.17",
-      "date": "2026-12-15",
-      "text": "Show all launch benchmark summaries in A/B output."
     }
   ]
 }
