@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.11.16",
+  "version": "1.11.17",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.16/messages-improved-1.11.16.zip",
-    "size": 8593779,
-    "sha256": "e7b53e7f36e0e0935a197ede30cb62951bc462829a001e59318cd8ca1774ad30"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.17/messages-improved-1.11.17.zip",
+    "size": 8593951,
+    "sha256": "988480d6401c4674c234b6da44de00a8a3d3537fb309f54b59b5030517fedef4"
   },
   "changes": [
+    {
+      "version": "1.11.17",
+      "date": "2026-12-16",
+      "text": "Report missing phone RCS registration instead of ready."
+    },
     {
       "version": "1.11.16",
       "date": "2026-12-15",
@@ -64,19 +69,14 @@
       "text": "Replenish inbox pools after first frame."
     },
     {
-      "version": "1.11.16",
+      "version": "1.11.17",
       "date": "2026-12-15",
       "text": "Update phone registration reader documentation."
     },
     {
-      "version": "1.11.16",
+      "version": "1.11.17",
       "date": "2026-12-15",
       "text": "Show all launch benchmark summaries in A/B output."
-    },
-    {
-      "version": "1.11.16",
-      "date": "2026-12-15",
-      "text": "Factor seed prefs XML builder and test it."
     }
   ]
 }
