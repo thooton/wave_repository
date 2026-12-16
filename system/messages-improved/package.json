@@ -21,13 +21,18 @@
   ],
   "section": "system",
   "id": "messages_improved",
-  "version": "1.11.13",
+  "version": "1.11.14",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.13/messages-improved-1.11.13.zip",
-    "size": 8594206,
-    "sha256": "75fc5339b9f50b50c9a3a0487f345840b87d177bfa57409eb30447dd0fe8adfe"
+    "url": "https://github.com/thooton/wave_packages/releases/download/messages-improved-1.11.14/messages-improved-1.11.14.zip",
+    "size": 8594071,
+    "sha256": "ddf5e7d2c4a5f4c2bfaf5f96fad486e25543eb0944eb3e5c89235e7e29fc7e46"
   },
   "changes": [
+    {
+      "version": "1.11.14",
+      "date": "2026-12-15",
+      "text": "Clear stale RCS capabilities after setup."
+    },
     {
       "version": "1.11.13",
       "date": "2026-12-15",
@@ -49,34 +54,29 @@
       "text": "Replenish inbox pools after first frame."
     },
     {
-      "version": "1.11.13",
+      "version": "1.11.14",
       "date": "2026-12-15",
       "text": "Update phone registration reader documentation."
     },
     {
-      "version": "1.11.13",
+      "version": "1.11.14",
       "date": "2026-12-15",
       "text": "Show all launch benchmark summaries in A/B output."
     },
     {
-      "version": "1.11.13",
+      "version": "1.11.14",
       "date": "2026-12-15",
       "text": "Factor seed prefs XML builder and test it."
     },
     {
-      "version": "1.11.13",
+      "version": "1.11.14",
       "date": "2026-12-15",
       "text": "Export Tachyon phone registration and seed carrier-OTP helper configs."
     },
     {
-      "version": "1.11.13",
+      "version": "1.11.14",
       "date": "2026-12-15",
       "text": "Throttle legacy RCS recovery and avoid duplicate automatic renewal."
-    },
-    {
-      "version": "1.11.13",
-      "date": "2026-12-15",
-      "text": "Recover RCS when the active core rejects a seemingly fresh token."
     }
   ]
 }
