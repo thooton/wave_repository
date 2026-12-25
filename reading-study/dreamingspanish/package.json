@@ -1,0 +1,32 @@
+{
+  "type": "apk",
+  "name": "Dreaming Spanish",
+  "summary": "Free Spanish videos by difficulty",
+  "description": "An endless feed of Dreaming Spanish's free comprehensible-input videos, easiest first, each with its 0 to 100 difficulty. Jump to any difficulty from the menu and play videos full screen with the keypad.",
+  "author": "thooton",
+  "homepage": "https://github.com/thooton/wave_packages/tree/master/dreamingspanish",
+  "requires": {
+    "device": [
+      "XP3800"
+    ],
+    "sdk": 27
+  },
+  "depends": [],
+  "conflicts": [],
+  "replaces": [],
+  "section": "reading-study",
+  "id": "com.dreamingspanish.xp3",
+  "version": "1.0.0",
+  "download": {
+    "url": "https://github.com/thooton/wave_packages/releases/download/dreamingspanish-1.0.0/dreamingspanish-1.0.0.apk",
+    "size": 82191,
+    "sha256": "93047b202ef283aeb7dadf41c4e42d7658c289c7ee6289d2e23820dc8ff23405"
+  },
+  "changes": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-25",
+      "text": "Endless D-pad feed of free videos with 0-100 difficulty, difficulty jump and playback."
+    }
+  ]
+}
