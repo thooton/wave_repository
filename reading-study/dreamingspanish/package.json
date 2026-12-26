@@ -16,13 +16,18 @@
   "replaces": [],
   "section": "reading-study",
   "id": "com.dreamingspanish.xp3",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/dreamingspanish-1.0.1/dreamingspanish-1.0.1.apk",
-    "size": 82319,
-    "sha256": "47a8727244e87a5f8a2b9f188d512ced9fa60e81421f029a5ee8bf79bfbbae7e"
+    "url": "https://github.com/thooton/wave_packages/releases/download/dreamingspanish-1.0.2/dreamingspanish-1.0.2.apk",
+    "size": 88555,
+    "sha256": "01429999f41dd5dde8fd27b56bc9b099621f66eaaf14c7ec72cc44a91a06f012"
   },
   "changes": [
+    {
+      "version": "1.0.2",
+      "date": "2026-12-26",
+      "text": "Play authorized streams and offer the official watch page."
+    },
     {
       "version": "1.0.1",
       "date": "2026-12-25",
