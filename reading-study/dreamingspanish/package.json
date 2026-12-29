@@ -16,15 +16,20 @@
   "replaces": [],
   "section": "reading-study",
   "id": "com.dreamingspanish.xp3",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/dreamingspanish-1.0.3/dreamingspanish-1.0.3.apk",
-    "size": 88547,
-    "sha256": "947a53180a35d2d370e848dc980040180a1e7392ffbd510e85cb358e4bc0e91b"
+    "url": "https://github.com/thooton/wave_packages/releases/download/dreamingspanish-1.0.4/dreamingspanish-1.0.4.apk",
+    "size": 94763,
+    "sha256": "78e5e7d06aa0cb2ed8d9fd786a93f81b37e55d43e9f0bf955748531bad68bd77"
   },
   "changes": [
     {
-      "version": "1.0.3",
+      "version": "1.0.4",
+      "date": "2026-12-29",
+      "text": "Add Dreaming email-code sign-in for native free playback."
+    },
+    {
+      "version": "1.0.4",
       "date": "2026-12-29",
       "text": "Shorten Dreaming launcher label."
     },
