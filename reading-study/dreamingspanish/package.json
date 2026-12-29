@@ -16,15 +16,20 @@
   "replaces": [],
   "section": "reading-study",
   "id": "com.dreamingspanish.xp3",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/dreamingspanish-1.1.0/dreamingspanish-1.1.0.apk",
-    "size": 108382,
-    "sha256": "54dce9f64c6ba2ccde7cf078f9369ed6e09b938ac244c93ec8368700e97555e0"
+    "url": "https://github.com/thooton/wave_packages/releases/download/dreamingspanish-1.1.1/dreamingspanish-1.1.1.apk",
+    "size": 108590,
+    "sha256": "b7c4e382a3ee125f6bf8e05629686e987ab3558e027009d077ee0318d56f0253"
   },
   "changes": [
     {
-      "version": "1.1.0",
+      "version": "1.1.1",
+      "date": "2026-12-29",
+      "text": "Dreaming 1.1.1: compact feed rows with bold difficulty scores."
+    },
+    {
+      "version": "1.1.1",
       "date": "2026-12-29",
       "text": "Dreaming 1.1.0: make every thumbnail part of one vertical feed."
     },
@@ -34,12 +39,12 @@
       "text": "A sky that darkens with difficulty, and no stream address in the system log."
     },
     {
-      "version": "1.1.0",
+      "version": "1.1.1",
       "date": "2026-12-29",
       "text": "Redesign Dreaming as a sky that darkens with difficulty."
     },
     {
-      "version": "1.1.0",
+      "version": "1.1.1",
       "date": "2026-12-29",
       "text": "Dreaming: mockups for a redesign, and the one chosen (Crepúsculo)."
     },
@@ -49,12 +54,12 @@
       "text": "Native sign-in and playback only, kept across restarts, with no browser anywhere."
     },
     {
-      "version": "1.1.0",
+      "version": "1.1.1",
       "date": "2026-12-29",
       "text": "Add Dreaming email-code sign-in for native free playback."
     },
     {
-      "version": "1.1.0",
+      "version": "1.1.1",
       "date": "2026-12-29",
       "text": "Shorten Dreaming launcher label."
     },
@@ -67,11 +72,6 @@
       "version": "1.0.1",
       "date": "2026-12-25",
       "text": "Play and hand over only in the foreground; leave the catalog description to the maintainer."
-    },
-    {
-      "version": "1.0.0",
-      "date": "2026-12-25",
-      "text": "Endless D-pad feed of free videos with 0-100 difficulty, difficulty jump and playback."
     }
   ]
 }
