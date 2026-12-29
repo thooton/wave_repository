@@ -16,13 +16,18 @@
   "replaces": [],
   "section": "reading-study",
   "id": "com.dreamingspanish.xp3",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/dreamingspanish-1.0.2/dreamingspanish-1.0.2.apk",
-    "size": 88555,
-    "sha256": "01429999f41dd5dde8fd27b56bc9b099621f66eaaf14c7ec72cc44a91a06f012"
+    "url": "https://github.com/thooton/wave_packages/releases/download/dreamingspanish-1.0.3/dreamingspanish-1.0.3.apk",
+    "size": 88547,
+    "sha256": "947a53180a35d2d370e848dc980040180a1e7392ffbd510e85cb358e4bc0e91b"
   },
   "changes": [
+    {
+      "version": "1.0.3",
+      "date": "2026-12-29",
+      "text": "Shorten Dreaming launcher label."
+    },
     {
       "version": "1.0.2",
       "date": "2026-12-26",
