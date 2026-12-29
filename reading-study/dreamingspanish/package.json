@@ -16,40 +16,45 @@
   "replaces": [],
   "section": "reading-study",
   "id": "com.dreamingspanish.xp3",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/dreamingspanish-1.3.0/dreamingspanish-1.3.0.apk",
-    "size": 124530,
-    "sha256": "f91cc6d69936fd3456d7a918b6a5d8c87d085ef8021ed8dd13dd1efb018495c0"
+    "url": "https://github.com/thooton/wave_packages/releases/download/dreamingspanish-1.3.1/dreamingspanish-1.3.1.apk",
+    "size": 126042,
+    "sha256": "6106493c1c03d359d2e5db00859c0d013d432c77249822702bb73c3fc6ac9b0f"
   },
   "changes": [
     {
-      "version": "1.3.0",
+      "version": "1.3.1",
+      "date": "2026-12-29",
+      "text": "Dreaming 1.3.1: use transport controls to skip lessons."
+    },
+    {
+      "version": "1.3.1",
       "date": "2026-12-29",
       "text": "Dreaming 1.3.0: download the whole lesson when it opens, so the radio can sleep."
     },
     {
-      "version": "1.3.0",
+      "version": "1.3.1",
       "date": "2026-12-29",
       "text": "Dreaming 1.2.0: keep playing as audio in the background, and go on to the next lesson."
     },
     {
-      "version": "1.3.0",
+      "version": "1.3.1",
       "date": "2026-12-29",
       "text": "Slightly reduce Dreaming feed difficulty numbers."
     },
     {
-      "version": "1.3.0",
+      "version": "1.3.1",
       "date": "2026-12-29",
       "text": "Dreaming 1.1.2: keep playback position when switching apps."
     },
     {
-      "version": "1.3.0",
+      "version": "1.3.1",
       "date": "2026-12-29",
       "text": "Dreaming 1.1.1: compact feed rows with bold difficulty scores."
     },
     {
-      "version": "1.3.0",
+      "version": "1.3.1",
       "date": "2026-12-29",
       "text": "Dreaming 1.1.0: make every thumbnail part of one vertical feed."
     },
@@ -59,19 +64,14 @@
       "text": "A sky that darkens with difficulty, and no stream address in the system log."
     },
     {
-      "version": "1.3.0",
+      "version": "1.3.1",
       "date": "2026-12-29",
       "text": "Redesign Dreaming as a sky that darkens with difficulty."
     },
     {
-      "version": "1.3.0",
+      "version": "1.3.1",
       "date": "2026-12-29",
       "text": "Dreaming: mockups for a redesign, and the one chosen (Crepúsculo)."
-    },
-    {
-      "version": "1.0.5",
-      "date": "2026-12-29",
-      "text": "Native sign-in and playback only, kept across restarts, with no browser anywhere."
     }
   ]
 }
