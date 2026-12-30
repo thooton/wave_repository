@@ -2,7 +2,7 @@
   "type": "apk",
   "name": "Goodreads",
   "summary": "Discover books on Goodreads from the flip phone",
-  "description": "This replicates the Goodreads interface. You can browse popular or new books, search for books, and read descriptions\nor reviews.",
+  "description": "Browse Goodreads' popular and new books, genres and top lists, search for a book, read its description and community reviews, and keep a Want to Read list on the phone. No account needed.",
   "author": "thooton",
   "homepage": "https://github.com/thooton/wave_packages/tree/master/goodreads",
   "requires": {
@@ -16,13 +16,18 @@
   "replaces": [],
   "section": "reading-study",
   "id": "com.goodreads.xp3",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/goodreads-1.0.1/goodreads-1.0.1.apk",
-    "size": 933697,
-    "sha256": "b19437779bbecffd5d85ad8e56cf66147f5cb18685fd96cce8c3266600473a64"
+    "url": "https://github.com/thooton/wave_packages/releases/download/goodreads-1.0.2/goodreads-1.0.2.apk",
+    "size": 934217,
+    "sha256": "fb96a6ec83d012c56801671106ce0a92d366623517c6656a0b639d048aba9246"
   },
   "changes": [
+    {
+      "version": "1.0.2",
+      "date": "2026-12-30",
+      "text": "Open full reviews with D-pad scrolling."
+    },
     {
       "version": "1.0.1",
       "date": "2026-12-04",
