@@ -2,7 +2,7 @@
   "type": "apk",
   "name": "Flashcards",
   "summary": "Review flashcards using the Anki algorithm",
-  "description": "This is a simple flashcards app that copies Anki's algorithm (specifically the latest FSRS-based one). Benefit from spaced repetition in an easy-to-use interface.",
+  "description": "This is a simple flashcards app that copies Anki's algorithm (specifically the latest FSRS-based one). Benefit from spaced repetition in an easy-to-use interface!",
   "author": "thooton",
   "homepage": "https://github.com/thooton/wave_packages/tree/master/flashcards",
   "requires": {
@@ -16,25 +16,30 @@
   "replaces": [],
   "section": "reading-study",
   "id": "com.flashcards.xp3",
-  "version": "1.14.4",
+  "version": "1.15.0",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/flashcards-1.14.4/flashcards-1.14.4.apk",
-    "size": 422385,
-    "sha256": "2040ca4c8f482ef6454b1630e8f3e6e8afcdaaa2e77d3d899e4a79c248f588c5"
+    "url": "https://github.com/thooton/wave_packages/releases/download/flashcards-1.15.0/flashcards-1.15.0.apk",
+    "size": 423257,
+    "sha256": "f734de880ac3df5a20f223c7082cc24a15e5187208db44e9a2018996355f127b"
   },
   "changes": [
+    {
+      "version": "1.15.0",
+      "date": "2026-12-30",
+      "text": "New Cards Only hides the study backlog for one session."
+    },
     {
       "version": "1.14.4",
       "date": "2026-12-11",
       "text": "Options and Statistics share Anki's card face and text helper."
     },
     {
-      "version": "1.14.4",
+      "version": "1.15.0",
       "date": "2026-11-27",
       "text": "Revise catalog descriptions and retire Book Recs."
     },
     {
-      "version": "1.14.4",
+      "version": "1.15.0",
       "date": "2026-11-20",
       "text": "Publish packages into their catalog folders."
     },
@@ -49,7 +54,7 @@
       "text": "An unreadable collection is set aside rather than saved over."
     },
     {
-      "version": "1.14.4",
+      "version": "1.15.0",
       "date": "2026-11-19",
       "text": "Common: setup files written whole from any thread, leftover setup files cleaned up, and every app on common bumped."
     },
@@ -59,19 +64,14 @@
       "text": "Set up on the phone, on this phone only or with a command center that syncs the decks; no login built in."
     },
     {
-      "version": "1.14.4",
+      "version": "1.15.0",
       "date": "2026-11-19",
       "text": "Build and publish immutable Wave package releases alongside the legacy channel."
     },
     {
-      "version": "1.14.4",
+      "version": "1.15.0",
       "date": "2026-11-17",
       "text": "Turn Android backup on in every app, so adb backup can move their data to another phone."
-    },
-    {
-      "version": "1.13.0",
-      "date": "2026-11-03",
-      "text": "Show how much of a deck is learned, not just introduced."
     }
   ]
 }
