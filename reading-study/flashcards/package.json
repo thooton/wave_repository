@@ -16,13 +16,18 @@
   "replaces": [],
   "section": "reading-study",
   "id": "com.flashcards.xp3",
-  "version": "1.15.0",
+  "version": "1.15.1",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/flashcards-1.15.0/flashcards-1.15.0.apk",
-    "size": 423257,
-    "sha256": "f734de880ac3df5a20f223c7082cc24a15e5187208db44e9a2018996355f127b"
+    "url": "https://github.com/thooton/wave_packages/releases/download/flashcards-1.15.1/flashcards-1.15.1.apk",
+    "size": 423221,
+    "sha256": "c41abe010259b6de41a72b799a7867177a0f4c8fdd9a8f5e6dce82b35ca4dfe9"
   },
   "changes": [
+    {
+      "version": "1.15.1",
+      "date": "2026-12-30",
+      "text": "Move Flashcards new-only study into overview menu."
+    },
     {
       "version": "1.15.0",
       "date": "2026-12-30",
@@ -34,12 +39,12 @@
       "text": "Options and Statistics share Anki's card face and text helper."
     },
     {
-      "version": "1.15.0",
+      "version": "1.15.1",
       "date": "2026-11-27",
       "text": "Revise catalog descriptions and retire Book Recs."
     },
     {
-      "version": "1.15.0",
+      "version": "1.15.1",
       "date": "2026-11-20",
       "text": "Publish packages into their catalog folders."
     },
@@ -54,7 +59,7 @@
       "text": "An unreadable collection is set aside rather than saved over."
     },
     {
-      "version": "1.15.0",
+      "version": "1.15.1",
       "date": "2026-11-19",
       "text": "Common: setup files written whole from any thread, leftover setup files cleaned up, and every app on common bumped."
     },
@@ -64,14 +69,9 @@
       "text": "Set up on the phone, on this phone only or with a command center that syncs the decks; no login built in."
     },
     {
-      "version": "1.15.0",
+      "version": "1.15.1",
       "date": "2026-11-19",
       "text": "Build and publish immutable Wave package releases alongside the legacy channel."
-    },
-    {
-      "version": "1.15.0",
-      "date": "2026-11-17",
-      "text": "Turn Android backup on in every app, so adb backup can move their data to another phone."
     }
   ]
 }
