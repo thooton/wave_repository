@@ -12,13 +12,18 @@
     "sdk": 27
   },
   "id": "com.wave.xp3",
-  "version": "0.7.47",
+  "version": "0.7.48",
   "download": {
-    "url": "https://github.com/thooton/wave/releases/download/wave-0.7.47/wave-0.7.47.apk",
-    "size": 236790,
-    "sha256": "853fd6ccedc2e70b9146aa50e990e802f5db959ca25740cf1b5cadcb87bf2480"
+    "url": "https://github.com/thooton/wave/releases/download/wave-0.7.48/wave-0.7.48.apk",
+    "size": 238422,
+    "sha256": "6ac3128e351f6b1993c1ad304d44aa35e349ac611a64b48d212f11faf83aa646"
   },
   "changes": [
+    {
+      "version": "0.7.48",
+      "date": "2026-12-31",
+      "text": "Download updates together, then install them one at a time."
+    },
     {
       "version": "0.7.47",
       "date": "2026-12-04",
@@ -63,11 +68,6 @@
       "version": "0.7.39",
       "date": "2026-11-20",
       "text": "Replace the confirm screen with a confirm sheet."
-    },
-    {
-      "version": "0.7.36",
-      "date": "2026-11-20",
-      "text": "Rename Home sections to Device and Links; allow T9 in Search."
     }
   ]
 }
