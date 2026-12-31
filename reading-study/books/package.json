@@ -2,7 +2,7 @@
   "type": "apk",
   "name": "Books",
   "summary": "Read ebooks on your phone without a connection",
-  "description": "Read books loaded from the SD card in a simple and intuitive interface.",
+  "description": "Browse your stored books and open them where you left off. Works offline with the keypad and supports books on the removable card. Import Spanish stories and look up each word with a cursor.",
   "author": "thooton",
   "homepage": "https://github.com/thooton/wave_packages/tree/master/books",
   "requires": {
@@ -16,40 +16,45 @@
   "replaces": [],
   "section": "reading-study",
   "id": "com.books.xp3",
-  "version": "1.1.8",
+  "version": "1.2.0",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/books-1.1.8/books-1.1.8.apk",
-    "size": 3396321,
-    "sha256": "47477c5254866818eca2b28be0c0323a5c387fc94cd5474a3e56850321bebae7"
+    "url": "https://github.com/thooton/wave_packages/releases/download/books-1.2.0/books-1.2.0.apk",
+    "size": 3406133,
+    "sha256": "b57e703de9b2c00ca91b54361f69a9668a13e3356bedcf947e07c7fd86eeec78"
   },
   "changes": [
+    {
+      "version": "1.2.0",
+      "date": "2026-12-31",
+      "text": "Import glossed Spanish stories and read them with a word cursor."
+    },
     {
       "version": "1.1.8",
       "date": "2026-12-04",
       "text": "Export MOBI conversions to the SD card only."
     },
     {
-      "version": "1.1.8",
+      "version": "1.2.0",
       "date": "2026-11-20",
       "text": "Publish packages into their catalog folders."
     },
     {
-      "version": "1.1.8",
+      "version": "1.2.0",
       "date": "2026-11-19",
       "text": "Common: setup files written whole from any thread, leftover setup files cleaned up, and every app on common bumped."
     },
     {
-      "version": "1.1.8",
+      "version": "1.2.0",
       "date": "2026-11-19",
       "text": "Use common keypad and sizing helpers in existing UI consumers."
     },
     {
-      "version": "1.1.8",
+      "version": "1.2.0",
       "date": "2026-11-19",
       "text": "Build and publish immutable Wave package releases alongside the legacy channel."
     },
     {
-      "version": "1.1.8",
+      "version": "1.2.0",
       "date": "2026-11-17",
       "text": "Turn Android backup on in every app, so adb backup can move their data to another phone."
     },
@@ -67,11 +72,6 @@
       "version": "1.1.2",
       "date": "2026-10-28",
       "text": "Changing a setting keeps your page, finished books stay finished, and notices fit."
-    },
-    {
-      "version": "1.1.1",
-      "date": "2026-10-22",
-      "text": "Read and write SD card books through Android's grant for the card."
     }
   ]
 }
