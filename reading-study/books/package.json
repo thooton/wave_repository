@@ -16,13 +16,18 @@
   "replaces": [],
   "section": "reading-study",
   "id": "com.books.xp3",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/books-1.2.0/books-1.2.0.apk",
-    "size": 3406133,
-    "sha256": "b57e703de9b2c00ca91b54361f69a9668a13e3356bedcf947e07c7fd86eeec78"
+    "url": "https://github.com/thooton/wave_packages/releases/download/books-1.2.1/books-1.2.1.apk",
+    "size": 3406373,
+    "sha256": "4b2b20ea462bbe596c263a40f9dbcc27e6172c0b47657d6b7e1119ef5299afc5"
   },
   "changes": [
+    {
+      "version": "1.2.1",
+      "date": "2026-12-31",
+      "text": "Import the tablet's Biblioteca stories as they are."
+    },
     {
       "version": "1.2.0",
       "date": "2026-12-31",
@@ -34,27 +39,27 @@
       "text": "Export MOBI conversions to the SD card only."
     },
     {
-      "version": "1.2.0",
+      "version": "1.2.1",
       "date": "2026-11-20",
       "text": "Publish packages into their catalog folders."
     },
     {
-      "version": "1.2.0",
+      "version": "1.2.1",
       "date": "2026-11-19",
       "text": "Common: setup files written whole from any thread, leftover setup files cleaned up, and every app on common bumped."
     },
     {
-      "version": "1.2.0",
+      "version": "1.2.1",
       "date": "2026-11-19",
       "text": "Use common keypad and sizing helpers in existing UI consumers."
     },
     {
-      "version": "1.2.0",
+      "version": "1.2.1",
       "date": "2026-11-19",
       "text": "Build and publish immutable Wave package releases alongside the legacy channel."
     },
     {
-      "version": "1.2.0",
+      "version": "1.2.1",
       "date": "2026-11-17",
       "text": "Turn Android backup on in every app, so adb backup can move their data to another phone."
     },
@@ -67,11 +72,6 @@
       "version": "1.1.3",
       "date": "2026-10-29",
       "text": "The page you rest on is saved within 4 seconds, and OK on 'Storage is turned off' opens Books' settings."
-    },
-    {
-      "version": "1.1.2",
-      "date": "2026-10-28",
-      "text": "Changing a setting keeps your page, finished books stay finished, and notices fit."
     }
   ]
 }
