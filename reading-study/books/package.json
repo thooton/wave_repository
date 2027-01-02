@@ -16,13 +16,18 @@
   "replaces": [],
   "section": "reading-study",
   "id": "com.books.xp3",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "download": {
-    "url": "https://github.com/thooton/wave_packages/releases/download/books-1.2.1/books-1.2.1.apk",
-    "size": 3406373,
-    "sha256": "4b2b20ea462bbe596c263a40f9dbcc27e6172c0b47657d6b7e1119ef5299afc5"
+    "url": "https://github.com/thooton/wave_packages/releases/download/books-1.3.0/books-1.3.0.apk",
+    "size": 3407845,
+    "sha256": "c51b23b69c26b2f1444abb576d75576ab58f06a7e75cc991b6d09b2ce1884e72"
   },
   "changes": [
+    {
+      "version": "1.3.0",
+      "date": "2027-01-02",
+      "text": "The word cursor reads on from line to line, and glosses show in a bubble."
+    },
     {
       "version": "1.2.1",
       "date": "2026-12-31",
@@ -39,27 +44,27 @@
       "text": "Export MOBI conversions to the SD card only."
     },
     {
-      "version": "1.2.1",
+      "version": "1.3.0",
       "date": "2026-11-20",
       "text": "Publish packages into their catalog folders."
     },
     {
-      "version": "1.2.1",
+      "version": "1.3.0",
       "date": "2026-11-19",
       "text": "Common: setup files written whole from any thread, leftover setup files cleaned up, and every app on common bumped."
     },
     {
-      "version": "1.2.1",
+      "version": "1.3.0",
       "date": "2026-11-19",
       "text": "Use common keypad and sizing helpers in existing UI consumers."
     },
     {
-      "version": "1.2.1",
+      "version": "1.3.0",
       "date": "2026-11-19",
       "text": "Build and publish immutable Wave package releases alongside the legacy channel."
     },
     {
-      "version": "1.2.1",
+      "version": "1.3.0",
       "date": "2026-11-17",
       "text": "Turn Android backup on in every app, so adb backup can move their data to another phone."
     },
@@ -67,11 +72,6 @@
       "version": "1.1.4",
       "date": "2026-11-01",
       "text": "Books Source saved on the SD card open instead of saying Not an EPUB."
-    },
-    {
-      "version": "1.1.3",
-      "date": "2026-10-29",
-      "text": "The page you rest on is saved within 4 seconds, and OK on 'Storage is turned off' opens Books' settings."
     }
   ]
 }
